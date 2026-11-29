@@ -1,0 +1,9 @@
+# Tooling installed locally for authoring (Google Modern Web Guidance skill) — not part of the site
+.agents/
+.claude/
+node_modules/
+skills-lock.json
+.mwgrc
+*.log
+.DS_Store
+Thumbs.db

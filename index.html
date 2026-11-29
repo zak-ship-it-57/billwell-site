@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="fr" dir="ltr" data-lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Billwell — Facturation & stock conformes DGI pour TPE et auto-entrepreneurs au Maroc</title>
+<meta name="description" content="Devis, factures, avoirs, TVA multi-taux et gestion de stock pour auto-entrepreneurs et TPE au Maroc. Prêt pour la facture électronique (UBL 2.1), sur votre appareil, sans abonnement.">
+<link rel="canonical" href="https://zak-ship-it-57.github.io/billwell-site/">
+<meta name="theme-color" content="#0b0f0d">
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Billwell">
+<meta property="og:title" content="Billwell — Facturation & stock conformes DGI pour TPE au Maroc">
+<meta property="og:description" content="Factures conformes (ICE, IF, patente), TVA multi-taux, avoirs et stock. Prête pour la facture électronique UBL 2.1. Sur votre appareil, sans abonnement.">
+<meta property="og:url" content="https://zak-ship-it-57.github.io/billwell-site/">
+<meta property="og:image" content="https://zak-ship-it-57.github.io/billwell-site/assets/screens/dashboard.png">
+<meta property="og:locale" content="fr_MA">
+<meta property="og:locale:alternate" content="ar_MA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Billwell — Facturation & stock conformes DGI pour TPE au Maroc">
+<meta name="twitter:description" content="Factures conformes, TVA multi-taux, avoirs et stock. Prête pour la facture électronique UBL 2.1. Sur votre appareil, sans abonnement.">
+<meta name="twitter:image" content="https://zak-ship-it-57.github.io/billwell-site/assets/screens/dashboard.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%232fbd7e'/%3E%3Ctext x='50' y='72' font-family='Arial,sans-serif' font-size='64' font-weight='700' text-anchor='middle' fill='%23062015'%3EB%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Billwell",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Windows, Android",
+  "description": "Facturation et gestion de stock pour auto-entrepreneurs et TPE au Maroc : devis, factures, avoirs, TVA multi-taux, et facture électronique UBL 2.1. Données sur votre appareil, sans abonnement.",
+  "inLanguage": ["fr", "ar", "en"],
+  "url": "https://zak-ship-it-57.github.io/billwell-site/",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "MAD" },
+  "softwareHelp": "https://zak-ship-it-57.github.io/billwell-site/",
+  "featureList": [
+    "Factures et devis conformes (ICE, IF, patente, série continue)",
+    "TVA multi-taux 20/10/0 et déclaration estimée",
+    "Avoirs (notes de crédit) et restitution de stock",
+    "Gestion de stock dérivée d'un registre de mouvements",
+    "Dépenses, charges récurrentes et compte de résultat",
+    "Facture électronique UBL 2.1 (prête pour la DGI/xHub)",
+    "Rapports, créances, relevés clients et exports CSV/PDF",
+    "Hors-ligne, données locales, trilingue (fr/ar/en)"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Billwell est-il conforme à la facturation électronique de la DGI ?", "acceptedAnswer": { "@type": "Answer", "text": "Billwell génère des factures structurées avec les mentions obligatoires (ICE, IF, patente, numérotation en série continue) et exporte la facture électronique au format UBL 2.1, le format retenu par la réforme marocaine. Le calendrier et les seuils d'obligation dépendent du décret d'application, non encore publié ; Billwell suit la réglementation et se met à jour." } },
+    { "@type": "Question", "name": "Mes données sont-elles envoyées dans le cloud ?", "acceptedAnswer": { "@type": "Answer", "text": "Non. Billwell stocke vos données localement sur votre appareil et fonctionne hors-ligne. Vous gardez le contrôle, avec une sauvegarde que vous déclenchez vous-même. Aucun cloud n'est obligatoire." } },
+    { "@type": "Question", "name": "Billwell gère-t-il la TVA et les avoirs ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui : TVA à 20 %, 10 % et 0 % (exonéré), ventilation par taux, et une estimation de la déclaration de TVA. Les avoirs (notes de crédit) sont numérotés séparément et peuvent, en option, remettre les quantités en stock." } },
+    { "@type": "Question", "name": "Convient-il aux auto-entrepreneurs ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Billwell est pensé d'abord pour les auto-entrepreneurs et les TPE : interface simple, mentions conformes, suivi des plafonds du régime auto-entrepreneur et de la retenue à la source applicable." } },
+    { "@type": "Question", "name": "Billwell est-il disponible en arabe ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui, Billwell est trilingue : français, العربية (avec mise en page de droite à gauche) et anglais, pensé pour le contexte marocain." } }
+  ]
+}
+</script>
+
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #0b0f0d;
+  --bg-2: #0e1411;
+  --panel: #131a16;
+  --panel-2: #172019;
+  --border: rgba(255,255,255,0.09);
+  --border-strong: rgba(255,255,255,0.16);
+  --text: #e9efeb;
+  --muted: #9aaaa0;
+  --accent: #2fbd7e;
+  --accent-strong: #26a96f;
+  --accent-ink: #052015;
+  --danger: #f08a7a;
+  --warn: #e7b86a;
+  --radius: 16px;
+  --radius-lg: 22px;
+  --maxw: 1140px;
+  --gutter: clamp(16px, 5vw, 40px);
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-ar: "Cairo", "Inter", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+html[dir="rtl"] body { font-family: var(--font-ar); }
+
+h1, h2, h3 { line-height: 1.15; letter-spacing: -0.02em; margin: 0; font-weight: 800; }
+p { margin: 0; }
+a { color: inherit; text-decoration: none; }
+
+.wrap { inline-size: min(100% - 2 * var(--gutter), var(--maxw)); margin-inline: auto; }
+
+/* ---------- Language toggle: show the active language, hide the other ---------- */
+[data-ar] { } /* text filled from attribute by JS on toggle */
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; gap: 0.55em;
+  font: inherit; font-weight: 700; cursor: pointer;
+  padding-block: 0.8em; padding-inline: 1.3em;
+  border-radius: 999px; border: 1px solid transparent;
+  transition: transform .12s ease, background .15s ease, border-color .15s ease;
+  white-space: nowrap;
+}
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--accent); color: var(--accent-ink); }
+.btn-primary:hover { background: var(--accent-strong); }
+.btn-ghost { background: transparent; color: var(--text); border-color: var(--border-strong); }
+.btn-ghost:hover { border-color: var(--accent); color: #fff; }
+.btn svg { inline-size: 1.1em; block-size: 1.1em; }
+
+/* ---------- Header ---------- */
+header.site {
+  position: sticky; inset-block-start: 0; z-index: 50;
+  background: color-mix(in oklab, var(--bg) 82%, transparent);
+  backdrop-filter: blur(14px);
+  border-block-end: 1px solid var(--border);
+}
+.nav { display: flex; align-items: center; gap: 1.2rem; min-block-size: 64px; }
+.brand { display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 800; font-size: 1.15rem; }
+.brand .mark {
+  inline-size: 30px; block-size: 30px; border-radius: 9px;
+  background: var(--accent); color: var(--accent-ink);
+  display: grid; place-content: center; font-weight: 800; font-size: 1.05rem;
+}
+.nav-links { display: flex; gap: 1.3rem; margin-inline-start: auto; font-size: .95rem; color: var(--muted); }
+.nav-links a:hover { color: var(--text); }
+.nav-actions { display: flex; align-items: center; gap: .7rem; margin-inline-start: 1.1rem; }
+html[dir="rtl"] .nav-links { margin-inline-start: auto; }
+.lang-toggle {
+  display: inline-flex; border: 1px solid var(--border-strong); border-radius: 999px; overflow: hidden; font-size: .85rem;
+}
+.lang-toggle button {
+  font: inherit; font-weight: 700; cursor: pointer; background: transparent; color: var(--muted);
+  border: 0; padding-block: .4em; padding-inline: .8em;
+}
+.lang-toggle button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+@media (max-width: 860px) { .nav-links { display: none; } }
+
+/* ---------- Hero ---------- */
+.hero { position: relative; padding-block: clamp(48px, 9vw, 104px) clamp(36px, 6vw, 64px); overflow: hidden; }
+.hero::before {
+  content: ""; position: absolute; inset-block-start: -30%; inset-inline: 0; block-size: 70%;
+  background: radial-gradient(60% 70% at 50% 0%, color-mix(in oklab, var(--accent) 26%, transparent), transparent 70%);
+  pointer-events: none; z-index: 0;
+}
+.hero .wrap { position: relative; z-index: 1; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: .5em;
+  font-size: .82rem; font-weight: 700; letter-spacing: .02em;
+  color: var(--accent); background: color-mix(in oklab, var(--accent) 14%, transparent);
+  border: 1px solid color-mix(in oklab, var(--accent) 34%, transparent);
+  padding-block: .4em; padding-inline: .9em; border-radius: 999px;
+}
+.hero h1 { font-size: clamp(2.1rem, 1.3rem + 3.6vw, 3.9rem); margin-block: 1rem .8rem; max-inline-size: 16ch; }
+.hero .lede { font-size: clamp(1.05rem, .98rem + .5vw, 1.3rem); color: var(--muted); max-inline-size: 56ch; }
+.hero-cta { display: flex; flex-wrap: wrap; gap: .8rem; margin-block-start: 1.8rem; }
+.hero-trust { margin-block-start: 1.5rem; font-size: .9rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: .4rem .9rem; }
+.hero-trust span { display: inline-flex; align-items: center; gap: .4em; }
+.dot { inline-size: 6px; block-size: 6px; border-radius: 50%; background: var(--accent); display: inline-block; }
+
+.hero-shot { margin-block-start: clamp(34px, 6vw, 60px); }
+
+/* ---------- Window frame for screenshots ---------- */
+.frame {
+  border: 1px solid var(--border-strong); border-radius: var(--radius-lg); overflow: hidden;
+  background: var(--panel); box-shadow: 0 30px 80px -30px rgba(0,0,0,.7);
+}
+.frame .bar { display: flex; align-items: center; gap: .45rem; padding: .7rem .9rem; background: var(--panel-2); border-block-end: 1px solid var(--border); }
+.frame .bar i { inline-size: 11px; block-size: 11px; border-radius: 50%; background: #3a4740; display: block; }
+.frame img { display: block; inline-size: 100%; block-size: auto; aspect-ratio: 2720 / 1700; }
+
+/* ---------- Section scaffolding ---------- */
+section { padding-block: clamp(46px, 7vw, 86px); }
+.section-head { max-inline-size: 60ch; margin-block-end: clamp(26px, 4vw, 46px); }
+.section-head .kicker { color: var(--accent); font-weight: 700; font-size: .9rem; letter-spacing: .02em; }
+.section-head h2 { font-size: clamp(1.6rem, 1.2rem + 1.8vw, 2.5rem); margin-block: .5rem .6rem; }
+.section-head p { color: var(--muted); font-size: 1.05rem; }
+
+/* ---------- Mandate strip ---------- */
+.mandate { background: linear-gradient(180deg, var(--bg-2), var(--bg)); border-block: 1px solid var(--border); }
+.mandate .grid { display: grid; gap: clamp(20px, 4vw, 48px); grid-template-columns: 1fr; align-items: center; }
+@media (min-width: 820px) { .mandate .grid { grid-template-columns: 1.1fr .9fr; } }
+.mandate h2 { font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.2rem); }
+.mandate p { color: var(--muted); margin-block-start: .8rem; }
+.mandate .note { margin-block-start: 1rem; font-size: .9rem; color: var(--muted); border-inline-start: 2px solid var(--warn); padding-inline-start: .9rem; }
+.timeline { display: grid; gap: .7rem; }
+.tl-item { display: flex; gap: .9rem; align-items: flex-start; background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: .9rem 1rem; }
+.tl-item .yr { font-weight: 800; color: var(--accent); min-inline-size: 4.2ch; }
+.tl-item span.t { color: var(--muted); font-size: .95rem; }
+
+/* ---------- Features ---------- */
+.features { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.feature { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.3rem; transition: border-color .15s ease, transform .15s ease; }
+.feature:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+.feature .ic { inline-size: 40px; block-size: 40px; border-radius: 11px; display: grid; place-content: center; background: color-mix(in oklab, var(--accent) 16%, transparent); color: var(--accent); margin-block-end: .9rem; }
+.feature .ic svg { inline-size: 21px; block-size: 21px; }
+.feature h3 { font-size: 1.08rem; }
+.feature p { color: var(--muted); font-size: .96rem; margin-block-start: .4rem; }
+
+/* ---------- Screenshots showcase ---------- */
+.shots { display: grid; gap: clamp(22px, 4vw, 40px); }
+.shot { display: grid; gap: clamp(16px, 3vw, 34px); align-items: center; grid-template-columns: 1fr; }
+@media (min-width: 880px) {
+  .shot { grid-template-columns: 1fr 1.35fr; }
+  .shot.flip .txt { order: 2; }
+}
+.shot .txt h3 { font-size: clamp(1.3rem, 1rem + 1vw, 1.7rem); }
+.shot .txt p { color: var(--muted); margin-block-start: .6rem; }
+.shot .txt ul { margin: 1rem 0 0; padding: 0; list-style: none; display: grid; gap: .5rem; }
+.shot .txt li { display: flex; gap: .6rem; align-items: flex-start; color: var(--muted); font-size: .96rem; }
+.shot .txt li svg { color: var(--accent); inline-size: 18px; block-size: 18px; flex: none; margin-block-start: .2rem; }
+
+/* ---------- Why ---------- */
+.why { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.why .card { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.4rem; }
+.why .card .big { font-size: 1.8rem; font-weight: 800; color: var(--accent); }
+.why .card h3 { font-size: 1.05rem; margin-block-start: .5rem; }
+.why .card p { color: var(--muted); font-size: .95rem; margin-block-start: .4rem; }
+
+/* ---------- FAQ ---------- */
+.faq { display: grid; gap: .7rem; max-inline-size: 820px; }
+.faq details { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: .4rem 1.1rem; }
+.faq summary { cursor: pointer; font-weight: 700; padding-block: .9rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; align-items: center; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--accent); font-size: 1.4rem; font-weight: 700; line-height: 1; }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { color: var(--muted); padding-block-end: 1rem; }
+
+/* ---------- Notify / CTA ---------- */
+.notify { text-align: center; }
+.notify .box {
+  background: linear-gradient(180deg, var(--panel-2), var(--panel));
+  border: 1px solid var(--border-strong); border-radius: var(--radius-lg);
+  padding: clamp(30px, 5vw, 56px); max-inline-size: 720px; margin-inline: auto;
+}
+.notify h2 { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem); }
+.notify p { color: var(--muted); margin-block-start: .7rem; max-inline-size: 48ch; margin-inline: auto; }
+.notify .btn { margin-block-start: 1.5rem; font-size: 1.05rem; padding-inline: 1.7em; }
+.notify .small { font-size: .85rem; margin-block-start: 1rem; }
+
+/* ---------- Footer ---------- */
+footer.site { border-block-start: 1px solid var(--border); padding-block: 2.4rem; color: var(--muted); font-size: .9rem; }
+footer.site .row { display: flex; flex-wrap: wrap; gap: 1rem 1.6rem; align-items: center; }
+footer.site a:hover { color: var(--text); }
+footer.site .spacer { margin-inline-start: auto; }
+.suite { display: inline-flex; align-items: center; gap: .5em; }
+
+:where(a, button, summary):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Billwell"><span class="mark">B</span> Billwell</a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="#features" data-ar="المميزات">Fonctionnalités</a>
+      <a href="#mandate" data-ar="الفوترة الإلكترونية">Conformité DGI</a>
+      <a href="#shots" data-ar="لقطات">Captures</a>
+      <a href="#faq" data-ar="أسئلة">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang-toggle" role="group" aria-label="Langue / اللغة">
+        <button type="button" data-setlang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-setlang="ar" aria-pressed="false">ع</button>
+      </div>
+      <a class="btn btn-primary" href="#notify" data-ar="أعلمني عند الإطلاق">Être prévenu</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow" data-ar="فوترة ومخزون · المغرب">Facturation &amp; stock · Maroc</span>
+      <h1 data-ar="فوترة مطابقة للمديرية العامة للضرائب، بسيطة وعلى جهازك.">La facturation conforme DGI, simple et sur votre appareil.</h1>
+      <p class="lede" data-ar="فواتير، عروض أسعار، إشعارات دائنة، ضريبة القيمة المضافة بعدّة نسب وإدارة المخزون للمقاولين الذاتيين والمقاولات الصغيرة جدًا بالمغرب. جاهزة للفاتورة الإلكترونية (UBL 2.1)، بدون اشتراك وبدون سحابة إجبارية.">Devis, factures, avoirs, TVA multi-taux et gestion de stock pour auto-entrepreneurs et TPE au Maroc. Prête pour la facture électronique (UBL&nbsp;2.1), sans abonnement et sans cloud obligatoire.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#notify" data-ar="أعلمني عند الإطلاق">Être prévenu au lancement</a>
+        <a class="btn btn-ghost" href="#features" data-ar="اكتشف المميزات">Voir les fonctionnalités</a>
+      </div>
+      <div class="hero-trust">
+        <span><i class="dot"></i> ICE · IF · Patente</span>
+        <span><i class="dot"></i> <span data-ar="ض.ق.م 20/10/0">TVA 20/10/0</span></span>
+        <span><i class="dot"></i> <span data-ar="هور خط · محلي">Hors-ligne · local</span></span>
+        <span><i class="dot"></i> Français · العربية · English</span>
+      </div>
+
+      <div class="hero-shot">
+        <figure class="frame" style="margin:0">
+          <div class="bar"><i></i><i></i><i></i></div>
+          <img src="assets/screens/dashboard.png" width="2720" height="1700" fetchpriority="high"
+               alt="Tableau de bord de Billwell : encaissements, factures en retard, déclaration de TVA et alertes de stock bas.">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- MANDATE -->
+  <section class="mandate" id="mandate">
+    <div class="wrap grid">
+      <div>
+        <span class="section-head kicker" data-ar="الفاتورة الإلكترونية قادمة">La facture électronique arrive</span>
+        <h2 style="margin-block:.5rem .2rem" data-ar="المغرب ينتقل إلى الفوترة الإلكترونية">Le Maroc passe à la facturation électronique</h2>
+        <p data-ar="تعمل المديرية العامة للضرائب على تعميم الفاتورة الإلكترونية (نموذج UBL 2.1، مع المصادقة عبر منصة xHub). تتولّد مع Billwell فواتير مهيكلة ومطابقة، مع تصدير للفاتورة الإلكترونية جاهز لذلك.">La DGI déploie la facture électronique au Maroc (format UBL&nbsp;2.1, modèle de clearance via la plateforme xHub). Billwell génère déjà des factures structurées, conformes, et un export e-facture prêt pour cette échéance.</p>
+        <p class="note" data-ar="ملاحظة: يبقى الجدول الزمني والعتبات رهينين بصدور مرسوم التطبيق. نعرض التواريخ المتداولة بحذر ونُحدّثها عند النشر الرسمي.">Transparence : le calendrier et les seuils d'obligation dépendent du décret d'application, non encore publié. Nous présentons les dates évoquées avec prudence et les mettons à jour dès leur publication officielle.</p>
+      </div>
+      <div class="timeline" aria-label="Calendrier indicatif">
+        <div class="tl-item"><span class="yr">2026</span><span class="t" data-ar="الشركات الكبرى الخاضعة للضريبة على الشركات (حسب الإعلانات).">Grandes entreprises assujetties à l'IS (selon les annonces).</span></div>
+        <div class="tl-item"><span class="yr">2027</span><span class="t" data-ar="المقاولات الصغيرة والمتوسطة والمقاولون الذاتيون فوق 500.000 درهم (رهن المرسوم).">PME, TPE et auto-entrepreneurs au-delà de 500&nbsp;000&nbsp;DH (sous réserve du décret).</span></div>
+        <div class="tl-item"><span class="yr">+</span><span class="t" data-ar="أصغر المقاولين الذاتيين لاحقًا — تبقى العتبات غير مؤكدة.">Les plus petits auto-entrepreneurs ensuite — seuils encore non confirmés.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker" data-ar="كل ما تحتاجه">Tout ce qu'il vous faut</span>
+        <h2 data-ar="من عرض السعر إلى الفاتورة الإلكترونية — والمخزون">Du devis à l'e-facture — et le stock avec.</h2>
+        <p data-ar="أداة واحدة لإصدار وثائق مطابقة، ومتابعة ضريبة القيمة المضافة والنفقات، وإدارة مخزونك.">Un seul outil pour émettre des documents conformes, suivre la TVA et les dépenses, et gérer votre stock.</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></div>
+          <h3 data-ar="فواتير وعروض أسعار مطابقة">Factures &amp; devis conformes</h3>
+          <p data-ar="المعلومات الإلزامية (ICE، IF، الباتنتا، ترقيم متسلسل)، وتحويل عرض السعر إلى فاتورة بنقرة.">Mentions obligatoires (ICE, IF, patente, série continue) et conversion devis → facture en un clic.</p>
+        </div>
+        <div class="feature">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h10"/></svg></div>
+          <h3 data-ar="ض.ق.م بعدّة نسب">TVA multi-taux</h3>
+          <p data-ar="20٪ / 10٪ / 0٪ (معفى)، توزيع حسب النسبة وتقدير تصريح ض.ق.م.">20 % / 10 % / 0 % (exonéré), ventilation par taux et estimation de la déclaration de TVA.</p>
+        </div>
+        <div class="feature">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10h18M7 15h4"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg></div>
+          <h3 data-ar="إشعارات دائنة (Avoirs)">Avoirs (notes de crédit)</h3>
+          <p data-ar="ترقيم مستقل (AV)، مع إعادة الكميات إلى المخزون بشكل اختياري.">Numérotation séparée (AV) et restitution des quantités en stock en option.</p>
+        </div>
+        <div class="feature">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8l-9-5-9 5v8l9 5 9-5zM3.3 7.3 12 12l8.7-4.7M12 12v9"/></svg></div>
+          <h3 data-ar="إدارة المخزون">Gestion de stock</h3>
+          <p data-ar="المخزون مُشتق من سجل حركات (وليس عدّادًا ثابتًا)، تنبيهات المخزون المنخفض، التقييم والهامش.">Stock dérivé d'un registre de mouvements (jamais un compteur figé) : alertes de stock bas, valorisation et marge.</p>
+        </div>
+        <div class="feature">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+          <h3 data-ar="النفقات والنتيجة">Dépenses &amp; résultat</h3>
+          <p data-ar="النفقات، الأعباء المتكررة، حساب النتيجة الشهري ومتابعة الخزينة.">Dépenses, charges récurrentes, compte de résultat mensuel et suivi de trésorerie.</p>
+        </div>
+        <div class="feature">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v12H4z"/><path d="M8 20h8M12 16v4"/><path d="M8 9l2 2 4-4"/></svg></div>
+          <h3 data-ar="فاتورة إلكترونية (UBL 2.1)">Facture électronique (UBL 2.1)</h3>
+          <p data-ar="تصدير مطابق للفاتورة الإلكترونية، جاهز للتصريح عبر DGI/xHub.">Export conforme au format retenu par la réforme, prêt pour la télédéclaration DGI/xHub.</p>
+        </div>
+        <div class="feature">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5M4 19h16M8 15v-4M12 15V8M16 15v-6"/></svg></div>
+          <h3 data-ar="تقارير وكشوفات">Rapports &amp; relevés</h3>
+          <p data-ar="رقم المعاملات، ض.ق.م، الديون المستحقة، كشوفات الزبناء، وتصدير CSV/PDF.">Chiffre d'affaires, TVA, créances, relevés clients et exports CSV / PDF.</p>
+        </div>
+        <div class="feature">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 20h10M12 18v2"/><path d="M8 11l2 2 4-4"/></svg></div>
+          <h3 data-ar="على جهازك">Sur votre appareil</h3>
+          <p data-ar="بيانات محلية، اشتغال دون اتصال، نسخة احتياطية بيدك — بدون سحابة إجبارية.">Données locales, fonctionnement hors-ligne, sauvegarde que vous maîtrisez — sans cloud obligatoire.</p>
+        </div>
+        <div class="feature">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div>
+          <h3 data-ar="ثلاثي اللغة">Trilingue</h3>
+          <p data-ar="الفرنسية، العربية (من اليمين إلى اليسار) والإنجليزية — مصمَّم للسياق المغربي (الدارجة).">Français, العربية (droite à gauche) et anglais — pensé pour le contexte marocain (darija).</p>
+        </div>
+        <div class="feature">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></div>
+          <h3 data-ar="بدون اشتراك">Sans abonnement</h3>
+          <p data-ar="تطبيق سطح مكتب — بدون رسوم شهرية ولا رسوم لكل فاتورة.">Application de bureau — pas de frais mensuels ni de coût par facture.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREENSHOTS -->
+  <section id="shots" style="background:var(--bg-2);border-block:1px solid var(--border)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker" data-ar="جولة سريعة">En images</span>
+        <h2 data-ar="واجهة واضحة، وثائق احترافية">Une interface claire, des documents professionnels.</h2>
+      </div>
+      <div class="shots">
+
+        <div class="shot">
+          <div class="txt">
+            <h3 data-ar="فاتورة مطابقة، جاهزة للطبع أو PDF">Une facture conforme, prête à imprimer ou en PDF</h3>
+            <p data-ar="رأسية بمعلوماتك الإلزامية، المبلغ بالحروف، ض.ق.م حسب النسبة، والاقتطاع من المصدر عند الاقتضاء.">En-tête avec vos mentions obligatoires, montant en toutes lettres, TVA par taux et retenue à la source le cas échéant.</p>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="ICE · IF · RC · الباتنتا على الوثيقة">ICE · IF · RC · patente sur le document</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تتبّع الأداءات والرصيد">Suivi des paiements et du solde</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تصدير الفاتورة الإلكترونية UBL">Export e-facture UBL en un clic</span></li>
+            </ul>
+          </div>
+          <figure class="frame" style="margin:0">
+            <div class="bar"><i></i><i></i><i></i></div>
+            <img src="assets/screens/invoice.png" width="2720" height="1700" loading="lazy"
+                 alt="Une facture payée dans Billwell, avec ICE, IF, patente, deux taux de TVA et montant en toutes lettres.">
+          </figure>
+        </div>
+
+        <div class="shot flip">
+          <div class="txt">
+            <h3 data-ar="مخزون دائمًا متوافق مع وثائقك">Un stock toujours cohérent avec vos documents</h3>
+            <p data-ar="كل كمية مباعة أو مشتراة أو معادة تُحدّث المخزون تلقائيًا. المخزون الحالي مُشتق من السجل، لا عدّاد يُخطئ.">Chaque quantité vendue, achetée ou retournée met le stock à jour. L'en-stock est dérivé du registre, pas un compteur qui dérive.</p>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تنبيهات المخزون المنخفض وعتبة إعادة الطلب">Alertes de stock bas &amp; seuil de réapprovisionnement</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تقييم المخزون والهامش">Valorisation du stock et marge</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تصدير CSV للمحاسب">Export CSV pour le comptable</span></li>
+            </ul>
+          </div>
+          <figure class="frame" style="margin:0">
+            <div class="bar"><i></i><i></i><i></i></div>
+            <img src="assets/screens/stock.png" width="2720" height="1700" loading="lazy"
+                 alt="Écran Stock de Billwell : articles suivis, en-stock, coût d'achat, valeur et statut.">
+          </figure>
+        </div>
+
+        <div class="shot">
+          <div class="txt">
+            <h3 data-ar="رؤية واضحة لنشاطك">Une vision claire de votre activité</h3>
+            <p data-ar="رقم المعاملات شهرًا بشهر، ض.ق.م، الديون المستحقة والنتيجة — بدون جدول Excel.">Chiffre d'affaires mois par mois, TVA, créances et résultat — sans tableur à maintenir.</p>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="لوحة قيادة بالمهام ذات الأولوية">Tableau de bord avec les tâches prioritaires</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تقدير تصريح ض.ق.م">Estimation de la déclaration de TVA</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="كشوفات الزبناء وتتبّع الديون">Relevés clients et suivi des impayés</span></li>
+            </ul>
+          </div>
+          <figure class="frame" style="margin:0">
+            <div class="bar"><i></i><i></i><i></i></div>
+            <img src="assets/screens/reports.png" width="2720" height="1700" loading="lazy"
+                 alt="Rapport de chiffre d'affaires sur douze mois dans Billwell, avec total HT, TVA et TTC.">
+          </figure>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker" data-ar="لماذا Billwell">Pourquoi Billwell</span>
+        <h2 data-ar="مصمَّم للمغرب، لا مكيَّف على عجل">Conçu pour le Maroc, pas adapté à la hâte.</h2>
+      </div>
+      <div class="why">
+        <div class="card">
+          <div class="big">0 DH/mois</div>
+          <h3 data-ar="بدون اشتراك لكل فاتورة">Sans abonnement par facture</h3>
+          <p data-ar="على عكس الحلول السحابية التي تفرض رسومًا شهرية أو سقفًا للفواتير، يشتغل Billwell على جهازك.">Contrairement aux solutions cloud à l'abonnement ou au plafond de factures, Billwell tourne sur votre appareil.</p>
+        </div>
+        <div class="card">
+          <div class="big">100 %</div>
+          <h3 data-ar="بياناتك عندك">Vos données chez vous</h3>
+          <p data-ar="تُخزَّن محليًا وتشتغل دون اتصال. أنت من يقرّر النسخ الاحتياطي، لا منصة بعيدة.">Stockées localement, utilisables hors-ligne. C'est vous qui décidez de la sauvegarde, pas une plateforme distante.</p>
+        </div>
+        <div class="card">
+          <div class="big">DGI</div>
+          <h3 data-ar="جاهز للفاتورة الإلكترونية">Prêt pour l'e-facture</h3>
+          <p data-ar="المعلومات الإلزامية وتصدير UBL 2.1 مبنيان منذ البداية — لا إضافة تُلحق لاحقًا.">Mentions obligatoires et export UBL 2.1 intégrés dès le départ — pas un module ajouté après coup.</p>
+        </div>
+        <div class="card">
+          <div class="big">ع / Fr</div>
+          <h3 data-ar="بلغتك">Dans votre langue</h3>
+          <p data-ar="فرنسية، عربية (من اليمين إلى اليسار) وإنجليزية، مع مفردات ملائمة للسياق المغربي.">Français, arabe (de droite à gauche) et anglais, avec un vocabulaire adapté au contexte marocain.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:var(--bg-2);border-block:1px solid var(--border)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 data-ar="أسئلة متكرّرة">Questions fréquentes</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary data-ar="هل Billwell مطابق للفوترة الإلكترونية للمديرية العامة للضرائب؟">Billwell est-il conforme à la facturation électronique de la DGI ?</summary>
+          <p data-ar="يُنتج Billwell فواتير مهيكلة بالمعلومات الإلزامية (ICE، IF، الباتنتا، ترقيم متسلسل) ويصدّر الفاتورة الإلكترونية بصيغة UBL 2.1 المعتمدة في الإصلاح المغربي. يبقى الجدول الزمني والعتبات رهينين بمرسوم التطبيق غير المنشور بعد؛ نتابع التنظيم ونُحدّث التطبيق.">Billwell génère des factures structurées avec les mentions obligatoires (ICE, IF, patente, numérotation en série continue) et exporte la facture électronique au format UBL 2.1, retenu par la réforme marocaine. Le calendrier et les seuils d'obligation dépendent du décret d'application, non encore publié ; nous suivons la réglementation et mettons l'application à jour.</p>
+        </details>
+        <details>
+          <summary data-ar="هل تُرسَل بياناتي إلى السحابة؟">Mes données sont-elles envoyées dans le cloud ?</summary>
+          <p data-ar="لا. يخزّن Billwell بياناتك محليًا على جهازك ويشتغل دون اتصال. تحتفظ بالتحكّم، مع نسخة احتياطية تُطلقها بنفسك. لا سحابة إجبارية.">Non. Billwell stocke vos données localement sur votre appareil et fonctionne hors-ligne. Vous gardez le contrôle, avec une sauvegarde que vous déclenchez vous-même. Aucun cloud n'est obligatoire.</p>
+        </details>
+        <details>
+          <summary data-ar="هل يدير Billwell ض.ق.م والإشعارات الدائنة؟">Billwell gère-t-il la TVA et les avoirs ?</summary>
+          <p data-ar="نعم: ض.ق.م بنسب 20٪ و10٪ و0٪ (معفى)، توزيع حسب النسبة، وتقدير لتصريح ض.ق.م. تُرقَّم الإشعارات الدائنة بشكل مستقل ويمكنها اختياريًا إعادة الكميات إلى المخزون.">Oui : TVA à 20 %, 10 % et 0 % (exonéré), ventilation par taux et estimation de la déclaration de TVA. Les avoirs sont numérotés séparément et peuvent, en option, remettre les quantités en stock.</p>
+        </details>
+        <details>
+          <summary data-ar="هل يناسب المقاولين الذاتيين؟">Convient-il aux auto-entrepreneurs ?</summary>
+          <p data-ar="نعم. صُمِّم Billwell أولًا للمقاولين الذاتيين والمقاولات الصغيرة جدًا: واجهة بسيطة، معلومات مطابقة، تتبّع سقوف نظام المقاول الذاتي والاقتطاع من المصدر عند الاقتضاء.">Oui. Billwell est pensé d'abord pour les auto-entrepreneurs et les TPE : interface simple, mentions conformes, suivi des plafonds du régime auto-entrepreneur et de la retenue à la source applicable.</p>
+        </details>
+        <details>
+          <summary data-ar="متى يصدر وهل هو مجاني؟">Quand sort-il et est-il gratuit ?</summary>
+          <p data-ar="Billwell في مراحله الأخيرة قبل الإطلاق. اترك بريدك الإلكتروني لتكون أول من يُعلَم عند توفّره وبشروط الاستعمال.">Billwell est en phase finale avant son lancement. Laissez votre e-mail pour être parmi les premiers informés de sa disponibilité et de ses conditions d'utilisation.</p>
+        </details>
+        <details>
+          <summary data-ar="هل هو متوفر بالعربية؟">Billwell est-il disponible en arabe ?</summary>
+          <p data-ar="نعم، Billwell ثلاثي اللغة: الفرنسية والعربية (بمظهر من اليمين إلى اليسار) والإنجليزية، مصمَّم للسياق المغربي.">Oui, Billwell est trilingue : français, العربية (avec une mise en page de droite à gauche) et anglais, pensé pour le contexte marocain.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTIFY -->
+  <section class="notify" id="notify">
+    <div class="wrap">
+      <div class="box">
+        <h2 data-ar="كن أول من يعرف عند الإطلاق">Soyez prévenu au lancement</h2>
+        <p data-ar="Billwell على وشك الصدور. اترك بريدك الإلكتروني ونُعلمك فور توفّره للمقاولين الذاتيين والمقاولات الصغيرة بالمغرب.">Billwell est sur le point de sortir. Laissez votre e-mail et nous vous préviendrons dès qu'il sera disponible pour les auto-entrepreneurs et TPE au Maroc.</p>
+        <!-- TODO: remplacer par l'adresse d'inscription réelle (liste d'attente) avant publication. -->
+        <a class="btn btn-primary" href="mailto:billwell@alcove.app?subject=Billwell%20-%20pr%C3%A9venez-moi%20au%20lancement&body=Bonjour%2C%20pr%C3%A9venez-moi%20quand%20Billwell%20sera%20disponible." data-ar="أعلمني بالبريد الإلكتروني">Me prévenir par e-mail</a>
+        <p class="small" data-ar="لا رسائل مزعجة — فقط رسالة واحدة عند الإطلاق.">Pas de spam — un seul message, au lancement.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap row">
+    <a class="brand" href="#top" style="font-size:1rem"><span class="mark" style="inline-size:24px;block-size:24px;font-size:.85rem">B</span> Billwell</a>
+    <span class="suite" data-ar="جزء من مجموعة Alcove">Fait partie de la suite Alcove</span>
+    <span class="spacer"></span>
+    <a href="#features" data-ar="المميزات">Fonctionnalités</a>
+    <a href="#faq">FAQ</a>
+    <span>© 2026 Billwell</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  // Preserve each element's original French text so we can restore it.
+  var nodes = document.querySelectorAll('[data-ar]');
+  nodes.forEach(function (el) { el.setAttribute('data-fr', el.textContent); });
+
+  function apply(lang) {
+    var ar = lang === 'ar';
+    root.setAttribute('lang', ar ? 'ar' : 'fr');
+    root.setAttribute('dir', ar ? 'rtl' : 'ltr');
+    root.setAttribute('data-lang', lang);
+    nodes.forEach(function (el) {
+      var v = el.getAttribute(ar ? 'data-ar' : 'data-fr');
+      if (v != null) el.textContent = v;
+    });
+    document.querySelectorAll('[data-setlang]').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-setlang') === lang));
+    });
+    try { localStorage.setItem('billwell.site.lang', lang); } catch (e) {}
+  }
+
+  document.querySelectorAll('[data-setlang]').forEach(function (b) {
+    b.addEventListener('click', function () { apply(b.getAttribute('data-setlang')); });
+  });
+
+  var saved;
+  try { saved = localStorage.getItem('billwell.site.lang'); } catch (e) {}
+  if (saved === 'ar') apply('ar');
+})();
+</script>
+</body>
+</html>
