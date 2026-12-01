@@ -6,7 +6,8 @@
 <title>Facturation électronique au Maroc : calendrier, obligations et préparation (2026–2027)</title>
 <meta name="description" content="Qui est concerné par la facture électronique au Maroc, à quelle échéance, et comment s'y préparer : format UBL 2.1, clearance via xHub, mentions obligatoires. Guide clair, dates sous réserve du décret.">
 <link rel="canonical" href="https://zak-ship-it-57.github.io/billwell-site/facturation-electronique-maroc.html">
-<meta name="theme-color" content="#0b0f0d">
+<meta name="theme-color" content="#efe7d6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141019" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Facturation électronique au Maroc : calendrier, obligations et préparation">
 <meta property="og:description" content="Format UBL 2.1, clearance via xHub, mentions obligatoires et étapes concrètes pour s'y préparer. Dates présentées avec prudence, sous réserve du décret.">
@@ -15,10 +16,10 @@
 <meta property="og:locale" content="fr_MA">
 <meta name="twitter:card" content="summary">
 
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%232fbd7e'/%3E%3Ctext x='50' y='72' font-family='Arial,sans-serif' font-size='64' font-weight='700' text-anchor='middle' fill='%23062015'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%235a3ff0'/%3E%3Cpath d='M50 16 59 41 84 50 59 59 50 84 41 59 16 50 41 41Z' fill='%23fbbd5a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <script type="application/ld+json">
 {
@@ -28,7 +29,7 @@
   "description": "Qui est concerné par la facture électronique au Maroc, à quelle échéance, et comment s'y préparer.",
   "inLanguage": "fr",
   "datePublished": "2026-11-29",
-  "dateModified": "2026-11-29",
+  "dateModified": "2026-12-01",
   "author": { "@type": "Organization", "name": "Billwell" },
   "publisher": { "@type": "Organization", "name": "Billwell" },
   "mainEntityOfPage": "https://zak-ship-it-57.github.io/billwell-site/facturation-electronique-maroc.html"
@@ -37,70 +38,114 @@
 
 <style>
 :root{
-  color-scheme: dark;
-  --bg:#0b0f0d; --panel:#131a16; --panel-2:#172019; --border:rgba(255,255,255,.09); --border-strong:rgba(255,255,255,.16);
-  --text:#e9efeb; --muted:#9aaaa0; --accent:#2fbd7e; --accent-strong:#26a96f; --accent-ink:#052015;
-  --warn:#e7b86a; --radius:16px; --maxw:760px; --gutter:clamp(16px,5vw,32px);
-  --font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+  --desk:#e7ddc9; --desk-2:#ded2b9; --sheet:#fffdf8; --sheet-2:#faf5ea;
+  --ink:#1b1626; --ink-soft:#413a52; --muted:#7a7184;
+  --rule:#e4dbc9; --rule-strong:#cdbf9f; --margin-red:#d8604a;
+  --violet:#5a3ff0; --violet-2:#7c5cff; --violet-ink:#fff; --violet-soft:#ece7ff;
+  --amber:#c9801f; --amber-soft:#f6e6c7; --ok:#1f8a5b;
+  --shadow:40px 60px 120px -50px rgba(40,28,80,.5); --shadow-sm:0 2px 10px -4px rgba(40,28,80,.2);
+  --radius:6px; --maxw:860px; --gutter:clamp(14px,4vw,40px);
+  --font:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-display:"Fraunces",Georgia,"Times New Roman",serif;
+  --mono:ui-monospace,"SFMono-Regular","Cascadia Code",Consolas,"Liberation Mono",monospace;
 }
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--desk:#0f0b15;--desk-2:#0b0810;--sheet:#1b1525;--sheet-2:#211a2e;--ink:#f3eefb;--ink-soft:#cfc6de;--muted:#a69dba;--rule:rgba(255,255,255,.10);--rule-strong:rgba(255,255,255,.2);--violet:#9b80ff;--violet-2:#b49bff;--violet-soft:rgba(124,92,255,.16);--amber:#f6b65a;--amber-soft:rgba(246,182,90,.16);--margin-red:#e07a66;--ok:#4cc48a;--shadow:40px 60px 120px -50px rgba(0,0,0,.8);--shadow-sm:0 2px 12px -4px rgba(0,0,0,.6);}}
+:root[data-theme="dark"]{color-scheme:dark;--desk:#0f0b15;--desk-2:#0b0810;--sheet:#1b1525;--sheet-2:#211a2e;--ink:#f3eefb;--ink-soft:#cfc6de;--muted:#a69dba;--rule:rgba(255,255,255,.10);--rule-strong:rgba(255,255,255,.2);--violet:#9b80ff;--violet-2:#b49bff;--violet-soft:rgba(124,92,255,.16);--amber:#f6b65a;--amber-soft:rgba(246,182,90,.16);--margin-red:#e07a66;--ok:#4cc48a;--shadow:40px 60px 120px -50px rgba(0,0,0,.8);--shadow-sm:0 2px 12px -4px rgba(0,0,0,.6);}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-.wrap{inline-size:min(100% - 2*var(--gutter),var(--maxw));margin-inline:auto}
-a{color:var(--accent)}
-a:hover{color:var(--accent-strong)}
-h1,h2,h3{line-height:1.2;letter-spacing:-.02em;font-weight:800}
-header.site{position:sticky;inset-block-start:0;z-index:50;background:color-mix(in oklab,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-block-end:1px solid var(--border)}
-.nav{display:flex;align-items:center;gap:1rem;min-block-size:60px}
-.brand{display:inline-flex;align-items:center;gap:.6rem;font-weight:800;color:var(--text);text-decoration:none}
-.brand .mark{inline-size:28px;block-size:28px;border-radius:8px;background:var(--accent);color:var(--accent-ink);display:grid;place-content:center;font-weight:800}
-.nav .cta{margin-inline-start:auto;font-weight:700;font-size:.9rem;color:var(--text);text-decoration:none;border:1px solid var(--border-strong);padding:.5em 1em;border-radius:999px}
-.nav .cta:hover{border-color:var(--accent)}
-article{padding-block:clamp(28px,5vw,52px) clamp(40px,7vw,72px)}
-.eyebrow{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.02em}
-h1{font-size:clamp(1.8rem,1.3rem+2.2vw,2.8rem);margin-block:.6rem 1rem}
-.lede{font-size:1.15rem;color:var(--muted);margin-block-end:1.4rem}
-.meta{font-size:.85rem;color:var(--muted);border-block:1px solid var(--border);padding-block:.7rem;margin-block-end:2rem}
-article h2{font-size:clamp(1.3rem,1.1rem+1vw,1.7rem);margin-block:2.2rem .7rem}
-article h3{font-size:1.1rem;margin-block:1.6rem .4rem}
-article p{margin-block:.8rem}
-article ul,article ol{color:var(--text);padding-inline-start:1.2rem}
-article li{margin-block:.4rem}
-.callout{background:var(--panel);border:1px solid var(--border);border-inline-start:3px solid var(--warn);border-radius:var(--radius);padding:1rem 1.2rem;margin-block:1.6rem;color:var(--muted);font-size:.95rem}
-.toc{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.3rem;margin-block:1.6rem}
-.toc strong{display:block;margin-block-end:.4rem;font-size:.9rem}
-.toc a{display:block;padding-block:.2rem;color:var(--muted);text-decoration:none;font-size:.95rem}
-.toc a:hover{color:var(--accent)}
-.cta-box{background:linear-gradient(180deg,var(--panel-2),var(--panel));border:1px solid var(--border-strong);border-radius:20px;padding:clamp(22px,4vw,34px);margin-block:2.4rem;text-align:center}
-.cta-box h2{margin-block:0 .4rem}
-.cta-box p{color:var(--muted);margin-block-end:1.2rem}
-.btn{display:inline-flex;align-items:center;gap:.5em;font-weight:700;background:var(--accent);color:var(--accent-ink);text-decoration:none;padding:.8em 1.5em;border-radius:999px}
-.btn:hover{background:var(--accent-strong);color:var(--accent-ink)}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;color:var(--ink);font-family:var(--font);line-height:1.7;font-size:16.5px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;background:var(--desk);background-image:radial-gradient(120% 80% at 50% -10%,color-mix(in oklab,var(--desk-2) 55%,transparent),transparent 60%),var(--zellige);background-size:auto,46px 46px}
+h1,h2,h3{margin:0;font-family:var(--font-display);font-weight:540;line-height:1.12;letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;color:var(--violet)}
+p{margin:0}
+a{color:var(--violet);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+/* document toolbar */
+header.bar{position:sticky;inset-block-start:0;z-index:50;background:color-mix(in oklab,var(--desk) 82%,transparent);backdrop-filter:saturate(1.3) blur(12px);border-block-end:1px solid transparent;transition:border-color .2s}
+header.bar.scrolled{border-block-end-color:var(--rule-strong)}
+.bar .in{inline-size:min(100% - 2*var(--gutter),var(--maxw));margin-inline:auto;display:flex;align-items:center;gap:.7rem;min-block-size:62px}
+.brand{display:inline-flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:-.01em;color:var(--ink)}
+.brand:hover{text-decoration:none}
+.brand .mark{inline-size:30px;block-size:30px;border-radius:8px;display:grid;place-content:center;background:linear-gradient(135deg,var(--violet),var(--violet-2))}
+.brand .mark svg{inline-size:18px;block-size:18px;color:var(--amber)}
+.filechip{display:none;align-items:center;gap:.5em;font-family:var(--mono);font-size:.76rem;font-weight:600;color:var(--muted);background:var(--sheet);border:1px solid var(--rule-strong);border-radius:7px;padding:.35em .7em}
+@media(min-width:720px){.filechip{display:inline-flex}}
+.actions{display:flex;align-items:center;gap:.5rem;margin-inline-start:auto}
+.icon-btn{inline-size:38px;block-size:38px;border-radius:9px;border:1px solid var(--rule-strong);background:var(--sheet);color:var(--ink-soft);cursor:pointer;display:grid;place-content:center}
+.icon-btn:hover{border-color:var(--violet);color:var(--violet)}
+.icon-btn svg{inline-size:17px;block-size:17px}
+.theme-toggle .moon{display:none}
+:root[data-theme="dark"] .theme-toggle .moon{display:block}
+:root[data-theme="dark"] .theme-toggle .sun{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .theme-toggle .moon{display:block}:root:not([data-theme="light"]) .theme-toggle .sun{display:none}}
+a.cta{font-weight:700;font-size:.92rem;color:var(--violet-ink);background:linear-gradient(135deg,var(--violet),var(--violet-2));padding:.55em 1.1em;border-radius:9px;box-shadow:0 12px 26px -12px color-mix(in oklab,var(--violet) 65%,transparent)}
+a.cta:hover{text-decoration:none;transform:translateY(-1px)}
+
+/* the sheet */
+.sheet{position:relative;inline-size:min(100% - 2*var(--gutter),var(--maxw));margin-inline:auto;margin-block:clamp(18px,4vw,48px) clamp(36px,7vw,72px);background:var(--sheet);border:1px solid var(--rule-strong);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.sheet::before{content:"";position:absolute;inset-block:0;inset-inline-start:clamp(14px,3vw,34px);inline-size:2px;background:var(--margin-red);opacity:.5;pointer-events:none}
+@media(max-width:640px){.sheet::before{display:none}}
+.doc{position:relative;padding:clamp(26px,5vw,56px);padding-inline-start:clamp(30px,6vw,76px)}
+.eyebrow{display:inline-block;font-family:var(--mono);font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}
+h1{font-size:clamp(2rem,1.4rem+2.6vw,3rem);margin-block:.6rem .8rem}
+.lede{font-size:1.18rem;color:var(--ink-soft);margin-block-end:1.3rem}
+.meta{font-family:var(--mono);font-size:.8rem;color:var(--muted);border-block:1px solid var(--rule);padding-block:.75rem;margin-block-end:2rem}
+.doc h2{font-size:clamp(1.35rem,1.1rem+1.1vw,1.9rem);margin-block:2.3rem .7rem}
+.doc h3{font-size:1.2rem;font-weight:560;margin-block:1.6rem .4rem}
+.doc p{margin-block:.85rem;color:var(--ink-soft)}
+.doc strong{color:var(--ink);font-weight:700}
+.doc ul,.doc ol{color:var(--ink-soft);padding-inline-start:1.3rem;margin-block:.9rem}
+.doc li{margin-block:.45rem}
+.doc ul li::marker{color:var(--violet)}
+.doc ol li::marker{color:var(--violet);font-weight:700}
+.callout{background:var(--sheet-2);border:1px solid var(--rule);border-inline-start:3px solid var(--amber);border-radius:var(--radius);padding:1rem 1.2rem;margin-block:1.7rem;color:var(--ink-soft);font-size:.96rem}
+.callout strong{color:var(--ink)}
+.toc{background:var(--sheet-2);border:1px solid var(--rule);border-radius:var(--radius);padding:1rem 1.3rem;margin-block:1.7rem}
+.toc strong{display:block;margin-block-end:.5rem;font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.toc a{display:block;padding-block:.25rem;color:var(--ink-soft);font-size:.96rem}
+.toc a:hover{color:var(--violet);text-decoration:none}
+.cta-box{position:relative;overflow:hidden;background:linear-gradient(145deg,#4b32d6,#7c5cff 60%,#8f6bff);border-radius:16px;padding:clamp(24px,4vw,38px);margin-block:2.6rem;text-align:center;color:#fff}
+.cta-box h2{color:#fff;margin-block:0 .4rem}
+.cta-box p{color:rgba(255,255,255,.9);margin-block-end:1.3rem}
+.btn{display:inline-flex;align-items:center;gap:.5em;font-weight:700;background:#fff;color:var(--violet);text-decoration:none;padding:.8em 1.6em;border-radius:9px;box-shadow:0 14px 30px -14px rgba(0,0,0,.4)}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
 .refs{font-size:.85rem;color:var(--muted)}
 .refs a{color:var(--muted);text-decoration:underline}
-footer.site{border-block-start:1px solid var(--border);padding-block:2rem;color:var(--muted);font-size:.88rem}
-footer.site .row{display:flex;flex-wrap:wrap;gap:.8rem 1.4rem;align-items:center}
-footer.site a{color:var(--muted);text-decoration:none}
-footer.site a:hover{color:var(--text)}
+.next{font-weight:700}
+footer.site{inline-size:min(100% - 2*var(--gutter),var(--maxw));margin-inline:auto;margin-block-end:3rem;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;align-items:center;color:var(--muted);font-size:.86rem}
+footer.site a{color:var(--muted)}
+footer.site a:hover{color:var(--ink);text-decoration:none}
+footer.site .brand{font-size:1rem}
 footer .spacer{margin-inline-start:auto}
-:where(a,button):focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+:where(a,button):focus-visible{outline:2px solid var(--violet);outline-offset:3px;border-radius:5px}
 </style>
 </head>
 <body>
 
-<header class="site">
-  <div class="wrap nav">
-    <a class="brand" href="index.html"><span class="mark">B</span> Billwell</a>
-    <a class="cta" href="index.html#download">Télécharger</a>
+<header class="bar">
+  <div class="in">
+    <a class="brand" href="index.html"><span class="mark"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 14 60 40 86 50 60 60 50 86 40 60 14 50 40 40Z" fill="currentColor"/></svg></span> Billwell</a>
+    <span class="filechip mono">guide · conformité</span>
+    <div class="actions">
+      <button type="button" class="icon-btn theme-toggle" aria-label="Thème clair / sombre">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A8 8 0 1 1 11.2 3a6 6 0 0 0 9.8 9.8Z"/></svg>
+      </button>
+      <a class="cta" href="index.html#signer">Télécharger</a>
+    </div>
   </div>
 </header>
 
-<article>
-  <div class="wrap">
+<main>
+  <article class="sheet">
+    <div class="doc">
     <span class="eyebrow">Conformité · Maroc</span>
     <h1>Facturation électronique au Maroc : calendrier, obligations et comment s'y préparer</h1>
     <p class="lede">La DGI généralise progressivement la facture électronique. Voici, en clair, ce qui change, qui est concerné et à quelle échéance — avec la prudence qui s'impose tant que le décret d'application n'est pas publié.</p>
-    <div class="meta">Mis à jour le 29 novembre 2026 · Lecture ~6 min · Par l'équipe Billwell</div>
+    <div class="meta">Mis à jour le 1ᵉʳ décembre 2026 · Lecture ~6 min · Par l'équipe Billwell</div>
 
     <div class="callout">
       <strong>À retenir d'abord :</strong> à la date de rédaction, le <em>décret d'application</em> qui fixe officiellement le calendrier, les seuils et les sanctions n'était pas encore publié. Les dates ci-dessous sont celles évoquées par les professionnels et la presse spécialisée ; considérez-les comme indicatives et vérifiez les communications officielles de la DGI avant toute décision.
@@ -179,19 +224,34 @@ footer .spacer{margin-inline-start:auto}
       <a href="https://www.gestisuite.com/blog/facture-electronique-maroc-obligations-avantages" rel="nofollow noopener" target="_blank">gestisuite.com</a>.
       Cet article est fourni à titre d'information et ne constitue pas un conseil fiscal.</p>
 
-    <p style="margin-block-start:1.6rem"><a href="logiciel-facture-auto-entrepreneur-maroc.html">→ À lire ensuite : Quel logiciel de facturation pour un auto-entrepreneur au Maroc ?</a></p>
-  </div>
-</article>
+    <p class="next" style="margin-block-start:1.6rem"><a href="logiciel-facture-auto-entrepreneur-maroc.html">→ À lire ensuite : Quel logiciel de facturation pour un auto-entrepreneur au Maroc ?</a></p>
+    </div>
+  </article>
+</main>
 
 <footer class="site">
-  <div class="wrap row">
-    <a class="brand" href="index.html" style="color:var(--muted)"><span class="mark" style="inline-size:22px;block-size:22px;font-size:.8rem">B</span> Billwell</a>
-    <span>Fait partie de la suite Alcove</span>
-    <span class="spacer"></span>
-    <a href="index.html">Accueil</a>
-    <a href="index.html#faq">FAQ</a>
-    <span>© 2026 Billwell</span>
-  </div>
+  <a class="brand" href="index.html"><span class="mark" style="inline-size:24px;block-size:24px"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 14 60 40 86 50 60 60 50 86 40 60 14 50 40 40Z" fill="currentColor"/></svg></span> Billwell</a>
+  <span>Fait partie de la suite Alcove</span>
+  <span class="spacer"></span>
+  <a href="index.html">Accueil</a>
+  <a href="logiciel-facture-auto-entrepreneur-maroc.html">Choisir un logiciel</a>
+  <span>© 2026 Billwell</span>
 </footer>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  function zellige(s){var svg="<svg xmlns='http://www.w3.org/2000/svg' width='46' height='46' viewBox='0 0 46 46'><g fill='none' stroke='"+s+"' stroke-width='1'><rect x='11' y='11' width='24' height='24'/><rect x='11' y='11' width='24' height='24' transform='rotate(45 23 23)'/></g></svg>";return "url(\"data:image/svg+xml,"+encodeURIComponent(svg)+"\")";}
+  root.style.setProperty('--zellige',zellige('rgba(90,63,240,.10)'));
+  function setTheme(t){if(t==='light'||t==='dark'){root.setAttribute('data-theme',t);try{localStorage.setItem('billwell.ledger.theme',t);}catch(e){}}}
+  try{var st=localStorage.getItem('billwell.ledger.theme');if(st)setTheme(st);}catch(e){}
+  var tt=document.querySelector('.theme-toggle');
+  if(tt)tt.addEventListener('click',function(){var dark=matchMedia('(prefers-color-scheme: dark)').matches;var cur=root.getAttribute('data-theme')||(dark?'dark':'light');setTheme(cur==='dark'?'light':'dark');});
+  var header=document.querySelector('header.bar');var ticking=false;
+  function onScroll(){header.classList.toggle('scrolled',(document.documentElement.scrollTop||document.body.scrollTop)>8);ticking=false;}
+  addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(onScroll);ticking=true;}},{passive:true});
+  onScroll();
+})();
+</script>
 </body>
 </html>
