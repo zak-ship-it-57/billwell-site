@@ -3,30 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Billwell — Facturation & stock conformes DGI pour TPE et auto-entrepreneurs au Maroc</title>
+<title>Billwell — Facturation &amp; stock conformes DGI pour TPE et auto-entrepreneurs au Maroc</title>
 <meta name="description" content="Devis, factures, avoirs, TVA multi-taux et gestion de stock pour auto-entrepreneurs et TPE au Maroc. Prêt pour la facture électronique (UBL 2.1), sur votre appareil, sans abonnement.">
 <link rel="canonical" href="https://zak-ship-it-57.github.io/billwell-site/">
-<meta name="theme-color" content="#0b0f0d">
+<meta name="theme-color" content="#efe7d6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141019" media="(prefers-color-scheme: dark)">
 
 <!-- Open Graph / Twitter -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Billwell">
-<meta property="og:title" content="Billwell — Facturation & stock conformes DGI pour TPE au Maroc">
+<meta property="og:title" content="Billwell — Facturation &amp; stock conformes DGI pour TPE au Maroc">
 <meta property="og:description" content="Factures conformes (ICE, IF, patente), TVA multi-taux, avoirs et stock. Prête pour la facture électronique UBL 2.1. Sur votre appareil, sans abonnement.">
 <meta property="og:url" content="https://zak-ship-it-57.github.io/billwell-site/">
-<meta property="og:image" content="https://zak-ship-it-57.github.io/billwell-site/assets/screens/dashboard.png">
+<meta property="og:image" content="https://zak-ship-it-57.github.io/billwell-site/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Billwell — facturation et stock conformes DGI pour les TPE et auto-entrepreneurs au Maroc.">
 <meta property="og:locale" content="fr_MA">
 <meta property="og:locale:alternate" content="ar_MA">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Billwell — Facturation & stock conformes DGI pour TPE au Maroc">
+<meta name="twitter:title" content="Billwell — Facturation &amp; stock conformes DGI pour TPE au Maroc">
 <meta name="twitter:description" content="Factures conformes, TVA multi-taux, avoirs et stock. Prête pour la facture électronique UBL 2.1. Sur votre appareil, sans abonnement.">
-<meta name="twitter:image" content="https://zak-ship-it-57.github.io/billwell-site/assets/screens/dashboard.png">
+<meta name="twitter:image" content="https://zak-ship-it-57.github.io/billwell-site/assets/og.png">
 
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%232fbd7e'/%3E%3Ctext x='50' y='72' font-family='Arial,sans-serif' font-size='64' font-weight='700' text-anchor='middle' fill='%23062015'%3EB%3C/text%3E%3C/svg%3E">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%235a3ff0'/%3E%3Cpath d='M50 16 59 41 84 50 59 59 50 84 41 59 16 50 41 41Z' fill='%23fbbd5a'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/screens/dashboard.webp" type="image/webp" fetchpriority="high">
 
 <script type="application/ld+json">
 {
@@ -61,536 +62,894 @@
   "mainEntity": [
     { "@type": "Question", "name": "Billwell est-il conforme à la facturation électronique de la DGI ?", "acceptedAnswer": { "@type": "Answer", "text": "Billwell génère des factures structurées avec les mentions obligatoires (ICE, IF, patente, numérotation en série continue) et exporte la facture électronique au format UBL 2.1, le format retenu par la réforme marocaine. Le calendrier et les seuils d'obligation dépendent du décret d'application, non encore publié ; Billwell suit la réglementation et se met à jour." } },
     { "@type": "Question", "name": "Mes données sont-elles envoyées dans le cloud ?", "acceptedAnswer": { "@type": "Answer", "text": "Non. Billwell stocke vos données localement sur votre appareil et fonctionne hors-ligne. Vous gardez le contrôle, avec une sauvegarde que vous déclenchez vous-même. Aucun cloud n'est obligatoire." } },
-    { "@type": "Question", "name": "Billwell gère-t-il la TVA et les avoirs ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui : TVA à 20 %, 10 % et 0 % (exonéré), ventilation par taux, et une estimation de la déclaration de TVA. Les avoirs (notes de crédit) sont numérotés séparément et peuvent, en option, remettre les quantités en stock." } },
+    { "@type": "Question", "name": "Billwell est-il disponible, et est-il gratuit ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Billwell est disponible dès maintenant pour Windows, gratuitement — téléchargez-le depuis cette page. La version Android est en préparation." } },
     { "@type": "Question", "name": "Convient-il aux auto-entrepreneurs ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Billwell est pensé d'abord pour les auto-entrepreneurs et les TPE : interface simple, mentions conformes, suivi des plafonds du régime auto-entrepreneur et de la retenue à la source applicable." } },
     { "@type": "Question", "name": "Billwell est-il disponible en arabe ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui, Billwell est trilingue : français, العربية (avec mise en page de droite à gauche) et anglais, pensé pour le contexte marocain." } }
   ]
 }
 </script>
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
 <style>
+/* ============ Tokens ============ */
 :root {
+  color-scheme: light;
+  --desk: #e7ddc9;          /* desk behind the sheet */
+  --desk-2: #ded2b9;
+  --sheet: #fffdf8;         /* the paper */
+  --sheet-2: #faf5ea;       /* zebra / inset */
+  --ink: #1b1626;
+  --ink-soft: #413a52;
+  --muted: #7a7184;
+  --rule: #e4dbc9;          /* light ruling */
+  --rule-strong: #cdbf9f;   /* stronger ledger rule */
+  --violet: #5a3ff0;
+  --violet-2: #7c5cff;
+  --violet-ink: #ffffff;
+  --violet-soft: #ece7ff;
+  --amber: #c9801f;
+  --amber-soft: #f6e6c7;
+  --margin-red: #d8604a;    /* the red margin line of ledger paper */
+  --ok: #1f8a5b;
+  --shadow: 40px 60px 120px -50px rgba(40, 28, 80, .5);
+  --shadow-sm: 0 2px 10px -4px rgba(40, 28, 80, .2);
+  --radius: 6px;
+  --maxw: 1080px;
+  --gutter: clamp(14px, 4vw, 40px);
+  --pad: clamp(20px, 5vw, 64px);
+  --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-ar: "Cairo", "Plus Jakarta Sans", system-ui, sans-serif;
+  --mono: ui-monospace, "SFMono-Regular", "Cascadia Code", Consolas, "Liberation Mono", monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --desk: #0f0b15; --desk-2: #0b0810;
+    --sheet: #1b1525; --sheet-2: #211a2e;
+    --ink: #f3eefb; --ink-soft: #cfc6de; --muted: #a69dba;
+    --rule: rgba(255,255,255,.10); --rule-strong: rgba(255,255,255,.2);
+    --violet: #9b80ff; --violet-2: #b49bff; --violet-soft: rgba(124,92,255,.16);
+    --amber: #f6b65a; --amber-soft: rgba(246,182,90,.16);
+    --margin-red: #e07a66; --ok: #4cc48a;
+    --shadow: 40px 60px 120px -50px rgba(0,0,0,.8);
+    --shadow-sm: 0 2px 12px -4px rgba(0,0,0,.6);
+  }
+}
+:root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #0b0f0d;
-  --bg-2: #0e1411;
-  --panel: #131a16;
-  --panel-2: #172019;
-  --border: rgba(255,255,255,0.09);
-  --border-strong: rgba(255,255,255,0.16);
-  --text: #e9efeb;
-  --muted: #9aaaa0;
-  --accent: #2fbd7e;
-  --accent-strong: #26a96f;
-  --accent-ink: #052015;
-  --danger: #f08a7a;
-  --warn: #e7b86a;
-  --radius: 16px;
-  --radius-lg: 22px;
-  --maxw: 1140px;
-  --gutter: clamp(16px, 5vw, 40px);
-  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-ar: "Cairo", "Inter", system-ui, sans-serif;
+  --desk: #0f0b15; --desk-2: #0b0810;
+  --sheet: #1b1525; --sheet-2: #211a2e;
+  --ink: #f3eefb; --ink-soft: #cfc6de; --muted: #a69dba;
+  --rule: rgba(255,255,255,.10); --rule-strong: rgba(255,255,255,.2);
+  --violet: #9b80ff; --violet-2: #b49bff; --violet-soft: rgba(124,92,255,.16);
+  --amber: #f6b65a; --amber-soft: rgba(246,182,90,.16);
+  --margin-red: #e07a66; --ok: #4cc48a;
+  --shadow: 40px 60px 120px -50px rgba(0,0,0,.8);
+  --shadow-sm: 0 2px 12px -4px rgba(0,0,0,.6);
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-
 body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font-family: var(--font);
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  overflow-x: hidden;
+  margin: 0; color: var(--ink); font-family: var(--font); line-height: 1.6; font-size: 16.5px;
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; overflow-x: hidden;
+  background: var(--desk);
+  background-image:
+    radial-gradient(120% 80% at 50% -10%, color-mix(in oklab, var(--desk-2) 55%, transparent), transparent 60%),
+    var(--zellige);
+  background-size: auto, 46px 46px;
 }
 html[dir="rtl"] body { font-family: var(--font-ar); }
-
-h1, h2, h3 { line-height: 1.15; letter-spacing: -0.02em; margin: 0; font-weight: 800; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: 540; line-height: 1.08; letter-spacing: -.01em; }
+html[dir="rtl"] :where(h1,h2,h3) { font-family: var(--font-ar); font-weight: 800; letter-spacing: 0; line-height: 1.25; }
+h1 em, h2 em { font-style: italic; color: var(--violet); }
+html[dir="rtl"] :where(h1,h2) em { font-style: normal; }
 p { margin: 0; }
 a { color: inherit; text-decoration: none; }
+img { max-inline-size: 100%; display: block; }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
 
-.wrap { inline-size: min(100% - 2 * var(--gutter), var(--maxw)); margin-inline: auto; }
-
-/* ---------- Language toggle: show the active language, hide the other ---------- */
-[data-ar] { } /* text filled from attribute by JS on toggle */
-
-/* ---------- Buttons ---------- */
-.btn {
-  display: inline-flex; align-items: center; gap: 0.55em;
-  font: inherit; font-weight: 700; cursor: pointer;
-  padding-block: 0.8em; padding-inline: 1.3em;
-  border-radius: 999px; border: 1px solid transparent;
-  transition: transform .12s ease, background .15s ease, border-color .15s ease;
-  white-space: nowrap;
-}
-.btn:active { transform: translateY(1px); }
-.btn-primary { background: var(--accent); color: var(--accent-ink); }
-.btn-primary:hover { background: var(--accent-strong); }
-.btn-ghost { background: transparent; color: var(--text); border-color: var(--border-strong); }
-.btn-ghost:hover { border-color: var(--accent); color: #fff; }
-.btn svg { inline-size: 1.1em; block-size: 1.1em; }
-
-/* ---------- Header ---------- */
-header.site {
+/* ============ Document toolbar ============ */
+header.bar {
   position: sticky; inset-block-start: 0; z-index: 50;
-  background: color-mix(in oklab, var(--bg) 82%, transparent);
-  backdrop-filter: blur(14px);
-  border-block-end: 1px solid var(--border);
+  background: color-mix(in oklab, var(--desk) 82%, transparent);
+  backdrop-filter: saturate(1.3) blur(12px);
+  border-block-end: 1px solid transparent; transition: border-color .2s ease;
 }
-.nav { display: flex; align-items: center; gap: 1.2rem; min-block-size: 64px; }
-.brand { display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 800; font-size: 1.15rem; }
-.brand .mark {
-  inline-size: 30px; block-size: 30px; border-radius: 9px;
-  background: var(--accent); color: var(--accent-ink);
-  display: grid; place-content: center; font-weight: 800; font-size: 1.05rem;
+header.bar.scrolled { border-block-end-color: var(--rule-strong); }
+.bar .in { inline-size: min(100% - 2*var(--gutter), var(--maxw)); margin-inline: auto; display: flex; align-items: center; gap: .7rem; min-block-size: 62px; }
+.brand { display: inline-flex; align-items: center; gap: .55rem; font-weight: 800; font-size: 1.12rem; letter-spacing: -.01em; }
+.brand .mark { inline-size: 30px; block-size: 30px; border-radius: 8px; display: grid; place-content: center; background: linear-gradient(135deg, var(--violet), var(--violet-2)); }
+.brand .mark svg { inline-size: 18px; block-size: 18px; color: var(--amber); }
+.filechip {
+  display: none; align-items: center; gap: .5em; font-family: var(--mono); font-size: .76rem; font-weight: 600;
+  color: var(--muted); background: var(--sheet); border: 1px solid var(--rule-strong); border-radius: 7px; padding: .35em .7em;
 }
-.nav-links { display: flex; gap: 1.3rem; margin-inline-start: auto; font-size: .95rem; color: var(--muted); }
-.nav-links a:hover { color: var(--text); }
-.nav-actions { display: flex; align-items: center; gap: .7rem; margin-inline-start: 1.1rem; }
-html[dir="rtl"] .nav-links { margin-inline-start: auto; }
-.lang-toggle {
-  display: inline-flex; border: 1px solid var(--border-strong); border-radius: 999px; overflow: hidden; font-size: .85rem;
+.filechip .dot { inline-size: 7px; block-size: 7px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 0 3px color-mix(in oklab, var(--ok) 22%, transparent); }
+@media (min-width: 720px) { .filechip { display: inline-flex; } }
+.bar nav { display: none; gap: 1.2rem; margin-inline-start: auto; font-size: .92rem; font-weight: 600; color: var(--muted); }
+.bar nav a { position: relative; padding-block: .3rem; }
+.bar nav a::after { content: ""; position: absolute; inset-inline-start: 0; inset-block-end: -2px; inline-size: 100%; block-size: 2px; background: var(--violet); transform: scaleX(0); transform-origin: 0 50%; transition: transform .22s ease; }
+html[dir="rtl"] .bar nav a::after { transform-origin: 100% 50%; }
+.bar nav a:hover, .bar nav a.active { color: var(--ink); }
+.bar nav a:hover::after, .bar nav a.active::after { transform: scaleX(1); }
+@media (min-width: 960px) { .bar nav { display: flex; } }
+.actions { display: flex; align-items: center; gap: .5rem; margin-inline-start: auto; }
+@media (min-width: 960px) { .actions { margin-inline-start: 1rem; } }
+.icon-btn { inline-size: 38px; block-size: 38px; border-radius: 9px; border: 1px solid var(--rule-strong); background: var(--sheet); color: var(--ink-soft); cursor: pointer; display: grid; place-content: center; transition: border-color .18s, color .18s; }
+.icon-btn:hover { border-color: var(--violet); color: var(--violet); }
+.icon-btn svg { inline-size: 17px; block-size: 17px; }
+.lang-toggle { display: inline-flex; border: 1px solid var(--rule-strong); border-radius: 9px; overflow: hidden; background: var(--sheet); }
+.lang-toggle button { font: inherit; font-weight: 700; font-size: .82rem; cursor: pointer; background: transparent; color: var(--muted); border: 0; padding: .45em .72em; transition: background .16s, color .16s; }
+.lang-toggle button[aria-pressed="true"] { background: var(--violet); color: var(--violet-ink); }
+.theme-toggle .moon { display: none; }
+:root[data-theme="dark"] .theme-toggle .moon { display: block; }
+:root[data-theme="dark"] .theme-toggle .sun { display: none; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .theme-toggle .moon { display: block; } :root:not([data-theme="light"]) .theme-toggle .sun { display: none; } }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; font: inherit; font-weight: 700; cursor: pointer; white-space: nowrap; padding-block: .72em; padding-inline: 1.2em; border-radius: 9px; border: 1px solid transparent; transition: transform .14s, box-shadow .2s, background .18s, border-color .18s, color .18s; }
+.btn:active { transform: translateY(1px); }
+.btn svg { inline-size: 1.1em; block-size: 1.1em; }
+.btn-primary { color: var(--violet-ink); background: linear-gradient(135deg, var(--violet), var(--violet-2)); box-shadow: 0 12px 26px -12px color-mix(in oklab, var(--violet) 65%, transparent); }
+.btn-primary:hover { box-shadow: 0 18px 36px -12px color-mix(in oklab, var(--violet) 72%, transparent); transform: translateY(-1px); }
+.btn-ghost { background: var(--sheet); color: var(--ink); border-color: var(--rule-strong); }
+.btn-ghost:hover { border-color: var(--violet); color: var(--violet); }
+header.bar .btn { padding-block: .55em; }
+
+/* ============ The sheet ============ */
+.sheet {
+  position: relative; inline-size: min(100% - 2*var(--gutter), var(--maxw)); margin-inline: auto;
+  margin-block: clamp(18px, 4vw, 54px) clamp(40px, 8vw, 90px);
+  background: var(--sheet); border: 1px solid var(--rule-strong); border-radius: var(--radius);
+  box-shadow: var(--shadow); overflow: hidden;
 }
-.lang-toggle button {
-  font: inherit; font-weight: 700; cursor: pointer; background: transparent; color: var(--muted);
-  border: 0; padding-block: .4em; padding-inline: .8em;
+/* the ledger margin line */
+.sheet::before {
+  content: ""; position: absolute; inset-block: 0; inset-inline-start: clamp(14px, 3.4vw, 40px);
+  inline-size: 2px; background: var(--margin-red); opacity: .5; pointer-events: none; z-index: 3;
 }
-.lang-toggle button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
-@media (max-width: 860px) { .nav-links { display: none; } }
-
-/* ---------- Hero ---------- */
-.hero { position: relative; padding-block: clamp(48px, 9vw, 104px) clamp(36px, 6vw, 64px); overflow: hidden; }
-.hero::before {
-  content: ""; position: absolute; inset-block-start: -30%; inset-inline: 0; block-size: 70%;
-  background: radial-gradient(60% 70% at 50% 0%, color-mix(in oklab, var(--accent) 26%, transparent), transparent 70%);
-  pointer-events: none; z-index: 0;
+@media (max-width: 640px) { .sheet::before { display: none; } }
+/* diagonal document watermark */
+.watermark {
+  position: absolute; inset-block-start: clamp(120px, 20vw, 220px); inset-inline: 0; z-index: 0; pointer-events: none;
+  text-align: center; font-family: var(--font-display); font-weight: 600; font-size: clamp(5rem, 22vw, 15rem);
+  color: var(--violet); opacity: .05; transform: rotate(-14deg); letter-spacing: .02em; user-select: none; white-space: nowrap;
 }
-.hero .wrap { position: relative; z-index: 1; }
-.eyebrow {
-  display: inline-flex; align-items: center; gap: .5em;
-  font-size: .82rem; font-weight: 700; letter-spacing: .02em;
-  color: var(--accent); background: color-mix(in oklab, var(--accent) 14%, transparent);
-  border: 1px solid color-mix(in oklab, var(--accent) 34%, transparent);
-  padding-block: .4em; padding-inline: .9em; border-radius: 999px;
+html[dir="rtl"] .watermark { font-family: var(--font-ar); transform: rotate(14deg); }
+.block { position: relative; z-index: 1; padding: var(--pad); padding-inline-start: clamp(30px, 6vw, 92px); }
+.block + .block { border-block-start: 1px solid var(--rule); }
+.rule-double { border-block-start: 3px double var(--rule-strong) !important; }
+.seclabel { display: flex; align-items: baseline; gap: .7rem; margin-block-end: 1.4rem; }
+.seclabel .no { font-family: var(--mono); font-size: .82rem; font-weight: 600; color: var(--violet); letter-spacing: .02em; }
+.seclabel h2 { font-size: clamp(1.5rem, 1.1rem + 1.8vw, 2.3rem); }
+.seclabel .fill { flex: 1; border-block-end: 1px dotted var(--rule-strong); transform: translateY(-.2em); }
+.lead { color: var(--ink-soft); max-inline-size: 60ch; font-size: 1.04rem; margin-block-start: .5rem; }
+
+/* ---- Masthead ---- */
+.masthead { display: grid; gap: 1.6rem; }
+.mh-top { display: flex; flex-wrap: wrap; gap: 1.2rem 2rem; align-items: flex-start; }
+.party { font-size: .9rem; }
+.party .k { font-family: var(--mono); font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+html[dir="rtl"] .party .k { font-family: var(--font-ar); letter-spacing: 0; }
+.party b { display: block; font-size: 1.05rem; font-weight: 800; margin-block-start: .15rem; }
+.party span { color: var(--ink-soft); }
+.mh-meta { margin-inline-start: auto; text-align: end; display: grid; gap: .55rem; }
+.mh-meta .line { display: flex; gap: .8rem; justify-content: flex-end; align-items: baseline; }
+.mh-meta .k { font-family: var(--mono); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+html[dir="rtl"] .mh-meta .k { font-family: var(--font-ar); letter-spacing: 0; }
+.mh-meta .v { font-family: var(--mono); font-weight: 600; font-size: .95rem; }
+.docno { font-family: var(--mono); font-weight: 700; color: var(--violet); font-size: 1.05rem; }
+
+.objet { display: grid; gap: .6rem; }
+.objet .k { font-family: var(--mono); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--amber); font-weight: 700; }
+html[dir="rtl"] .objet .k { font-family: var(--font-ar); letter-spacing: 0; }
+.objet h1 { font-size: clamp(2.1rem, 1.3rem + 3.4vw, 3.7rem); max-inline-size: 18ch; margin-block: .1rem .2rem; }
+.objet .lede { color: var(--ink-soft); font-size: clamp(1.02rem, .97rem + .35vw, 1.2rem); max-inline-size: 52ch; }
+.cta-row { display: flex; flex-wrap: wrap; gap: .7rem; margin-block-start: 1.1rem; }
+.hero-sub { margin-block-start: .7rem; font-family: var(--mono); font-size: .8rem; color: var(--muted); font-weight: 600; }
+.mentions { margin-block-start: 1.3rem; display: flex; flex-wrap: wrap; gap: .5rem; }
+.chip { display: inline-flex; align-items: center; gap: .4em; font-size: .82rem; font-weight: 700; color: var(--ink-soft); background: var(--sheet-2); border: 1px solid var(--rule-strong); border-radius: 999px; padding: .35em .85em; }
+.chip svg { inline-size: 15px; block-size: 15px; color: var(--violet); }
+
+/* ---- Figure (dashboard) ---- */
+.fig { position: relative; z-index: 1; padding: var(--pad); padding-inline-start: clamp(30px, 6vw, 92px); border-block-start: 1px solid var(--rule); }
+.figframe { border-radius: 10px; overflow: hidden; background: #0e0b16; border: 1px solid var(--rule-strong); box-shadow: var(--shadow-sm); cursor: zoom-in; }
+.figframe .fbar { display: flex; align-items: center; gap: .5rem; padding: .6rem .85rem; background: #171022; }
+.figframe .fbar i { inline-size: 10px; block-size: 10px; border-radius: 50%; background: #3a3348; }
+.figframe .fbar .url { margin-inline-start: .4rem; font-family: var(--mono); font-size: .7rem; color: #9b93ad; }
+.figframe img { inline-size: 100%; block-size: auto; aspect-ratio: 1800/1125; }
+.figcap { margin-block-start: .7rem; font-family: var(--mono); font-size: .8rem; color: var(--muted); display: flex; gap: .6rem; }
+.figcap b { color: var(--ink-soft); }
+
+/* ---- Itemized table + totals ---- */
+.ledger-wrap { display: grid; gap: clamp(1.4rem, 3vw, 2.2rem); grid-template-columns: 1fr; align-items: start; }
+@media (min-width: 900px) { .ledger-wrap { grid-template-columns: 1fr minmax(240px, 300px); } }
+.ltable { inline-size: 100%; }
+.lhead, .lrow { display: grid; grid-template-columns: 54px 1fr 92px auto; gap: .8rem; align-items: center; }
+.lhead { padding-block: .6rem; border-block-end: 2px solid var(--rule-strong); }
+.lhead .h { font-family: var(--mono); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+html[dir="rtl"] .lhead .h { font-family: var(--font-ar); letter-spacing: 0; }
+.lhead .end, .lrow .st { text-align: end; justify-self: end; }
+.lrow { padding-block: .95rem; border-block-end: 1px solid var(--rule); transition: background .16s; }
+.lrow:hover { background: var(--sheet-2); }
+.lrow .ln { font-family: var(--mono); font-weight: 600; color: var(--violet); font-size: .9rem; }
+.lrow .ds b { font-weight: 800; font-size: 1.04rem; }
+.lrow .ds p { color: var(--muted); font-size: .9rem; margin-block-start: .15rem; }
+.lrow .ref { font-family: var(--mono); font-size: .72rem; font-weight: 700; color: var(--ink-soft); background: var(--sheet-2); border: 1px solid var(--rule-strong); border-radius: 6px; padding: .2em .5em; justify-self: start; }
+.lrow .st { display: inline-flex; align-items: center; gap: .35em; color: var(--ok); font-weight: 800; font-size: .86rem; white-space: nowrap; }
+.lrow .st svg { inline-size: 16px; block-size: 16px; }
+@media (max-width: 640px) {
+  .lhead { display: none; }
+  .lrow { grid-template-columns: auto 1fr; gap: .4rem .8rem; padding-block: 1rem; }
+  .lrow .ln { grid-row: 1; }
+  .lrow .ds { grid-column: 2; grid-row: 1 / span 3; }
+  .lrow .ref { grid-column: 1; grid-row: 2; }
+  .lrow .st { grid-column: 1; grid-row: 3; justify-self: start; }
 }
-.hero h1 { font-size: clamp(2.1rem, 1.3rem + 3.6vw, 3.9rem); margin-block: 1rem .8rem; max-inline-size: 16ch; }
-.hero .lede { font-size: clamp(1.05rem, .98rem + .5vw, 1.3rem); color: var(--muted); max-inline-size: 56ch; }
-.hero-cta { display: flex; flex-wrap: wrap; gap: .8rem; margin-block-start: 1.8rem; }
-.hero-trust { margin-block-start: 1.5rem; font-size: .9rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: .4rem .9rem; }
-.hero-trust span { display: inline-flex; align-items: center; gap: .4em; }
-.dot { inline-size: 6px; block-size: 6px; border-radius: 50%; background: var(--accent); display: inline-block; }
 
-.hero-shot { margin-block-start: clamp(34px, 6vw, 60px); }
+.totals { background: var(--sheet-2); border: 1px solid var(--rule-strong); border-radius: 8px; padding: 1.2rem 1.3rem; position: sticky; inset-block-start: 84px; }
+.totals .tt { font-family: var(--mono); font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-block-end: .9rem; }
+html[dir="rtl"] .totals .tt { font-family: var(--font-ar); letter-spacing: 0; }
+.trow { display: flex; align-items: baseline; gap: .6rem; padding-block: .5rem; }
+.trow + .trow { border-block-start: 1px dotted var(--rule-strong); }
+.trow .lab { color: var(--ink-soft); font-size: .9rem; }
+.trow .dots { flex: 1; border-block-end: 1px dotted var(--rule-strong); transform: translateY(-.25em); }
+.trow .amt { font-family: var(--mono); font-weight: 700; font-size: .98rem; white-space: nowrap; }
+.tfinal { margin-block-start: .5rem; padding-block-start: .9rem; border-block-start: 3px double var(--rule-strong); display: flex; align-items: baseline; justify-content: space-between; gap: .6rem; }
+.tfinal .lab { font-weight: 800; font-size: .82rem; letter-spacing: .06em; text-transform: uppercase; }
+.tfinal .big { font-family: var(--font-display); font-weight: 560; color: var(--violet); font-size: 1.9rem; line-height: 1; }
+html[dir="rtl"] .tfinal .big { font-family: var(--font-ar); font-weight: 800; }
+.tnote { margin-block-start: .6rem; font-family: var(--mono); font-size: .72rem; color: var(--muted); text-align: end; }
 
-/* ---------- Window frame for screenshots ---------- */
-.frame {
-  border: 1px solid var(--border-strong); border-radius: var(--radius-lg); overflow: hidden;
-  background: var(--panel); box-shadow: 0 30px 80px -30px rgba(0,0,0,.7);
+/* ---- Annexes ---- */
+.annex { display: grid; gap: clamp(1.4rem, 3vw, 2.4rem); }
+.piece { display: grid; gap: 1.2rem; align-items: center; grid-template-columns: 1fr; }
+@media (min-width: 860px) { .piece { grid-template-columns: 1.15fr 1fr; } .piece.flip .pcopy { order: 2; } }
+.pcopy .ptag { display: inline-flex; align-items: center; gap: .45em; font-family: var(--mono); font-size: .74rem; font-weight: 700; color: var(--amber); letter-spacing: .04em; text-transform: uppercase; }
+html[dir="rtl"] .pcopy .ptag { font-family: var(--font-ar); letter-spacing: 0; }
+.pcopy h3 { font-size: clamp(1.35rem, 1.05rem + 1.2vw, 1.85rem); margin-block: .45rem .5rem; }
+.pcopy > p { color: var(--ink-soft); font-size: 1rem; }
+.pcopy ul { list-style: none; margin: .9rem 0 0; padding: 0; display: grid; gap: .5rem; }
+.pcopy li { display: flex; gap: .6rem; align-items: flex-start; color: var(--ink-soft); font-size: .96rem; }
+.pcopy li svg { color: var(--violet); inline-size: 18px; block-size: 18px; flex: none; margin-block-start: .18rem; }
+.pshot { position: relative; border-radius: 10px; overflow: hidden; background: #0e0b16; border: 1px solid var(--rule-strong); box-shadow: var(--shadow-sm); cursor: zoom-in; }
+.pshot .fbar { display: flex; gap: .4rem; padding: .55rem .8rem; background: #171022; }
+.pshot .fbar i { inline-size: 9px; block-size: 9px; border-radius: 50%; background: #3a3348; }
+.pshot img { inline-size: 100%; block-size: auto; aspect-ratio: 1800/1125; transition: transform .6s cubic-bezier(.22,.61,.36,1); }
+.pshot:hover img { transform: scale(1.03); }
+.clip { position: absolute; inset-block-start: -10px; inset-inline-end: 22px; z-index: 2; inline-size: 26px; block-size: 54px; border: 3px solid var(--amber); border-radius: 13px; opacity: .8; }
+
+/* ---- Journal (mandate) ---- */
+.jhead, .jrow { display: grid; grid-template-columns: 110px 1fr 120px; gap: .8rem; align-items: center; }
+.jhead { padding-block: .6rem; border-block-end: 2px solid var(--rule-strong); }
+.jhead .h { font-family: var(--mono); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+html[dir="rtl"] .jhead .h { font-family: var(--font-ar); letter-spacing: 0; }
+.jrow { padding-block: .9rem; border-block-end: 1px solid var(--rule); }
+.jrow .date { font-family: var(--mono); font-weight: 700; color: var(--violet); }
+.jrow .ec { color: var(--ink-soft); font-size: .98rem; }
+.jrow .stat { font-family: var(--mono); font-size: .8rem; font-weight: 700; color: var(--muted); justify-self: start; }
+.jrow.done { background: var(--violet-soft); border-radius: 6px; }
+.jrow.done .stat { color: var(--ok); display: inline-flex; align-items: center; gap: .3em; }
+.jrow.done .stat svg { inline-size: 15px; block-size: 15px; }
+@media (max-width: 640px) {
+  .jhead { display: none; }
+  .jrow { grid-template-columns: 1fr auto; gap: .3rem .8rem; }
+  .jrow .ec { grid-column: 1 / span 2; }
 }
-.frame .bar { display: flex; align-items: center; gap: .45rem; padding: .7rem .9rem; background: var(--panel-2); border-block-end: 1px solid var(--border); }
-.frame .bar i { inline-size: 11px; block-size: 11px; border-radius: 50%; background: #3a4740; display: block; }
-.frame img { display: block; inline-size: 100%; block-size: auto; aspect-ratio: 2720 / 1700; }
+.annot { margin-block-start: 1.1rem; font-size: .9rem; color: var(--muted); border-inline-start: 2px solid var(--amber); padding-inline-start: .9rem; max-inline-size: 70ch; }
+.jlink { display: inline-flex; align-items: center; gap: .3em; margin-block-start: 1.1rem; font-weight: 700; color: var(--violet); font-size: .95rem; }
+.jlink:hover { text-decoration: underline; text-underline-offset: 3px; }
 
-/* ---------- Section scaffolding ---------- */
-section { padding-block: clamp(46px, 7vw, 86px); }
-.section-head { max-inline-size: 60ch; margin-block-end: clamp(26px, 4vw, 46px); }
-.section-head .kicker { color: var(--accent); font-weight: 700; font-size: .9rem; letter-spacing: .02em; }
-.section-head h2 { font-size: clamp(1.6rem, 1.2rem + 1.8vw, 2.5rem); margin-block: .5rem .6rem; }
-.section-head p { color: var(--muted); font-size: 1.05rem; }
-
-/* ---------- Mandate strip ---------- */
-.mandate { background: linear-gradient(180deg, var(--bg-2), var(--bg)); border-block: 1px solid var(--border); }
-.mandate .grid { display: grid; gap: clamp(20px, 4vw, 48px); grid-template-columns: 1fr; align-items: center; }
-@media (min-width: 820px) { .mandate .grid { grid-template-columns: 1.1fr .9fr; } }
-.mandate h2 { font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.2rem); }
-.mandate p { color: var(--muted); margin-block-start: .8rem; }
-.mandate .note { margin-block-start: 1rem; font-size: .9rem; color: var(--muted); border-inline-start: 2px solid var(--warn); padding-inline-start: .9rem; }
-.timeline { display: grid; gap: .7rem; }
-.tl-item { display: flex; gap: .9rem; align-items: flex-start; background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: .9rem 1rem; }
-.tl-item .yr { font-weight: 800; color: var(--accent); min-inline-size: 4.2ch; }
-.tl-item span.t { color: var(--muted); font-size: .95rem; }
-
-/* ---------- Features ---------- */
-.features { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
-.feature { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.3rem; transition: border-color .15s ease, transform .15s ease; }
-.feature:hover { border-color: var(--border-strong); transform: translateY(-2px); }
-.feature .ic { inline-size: 40px; block-size: 40px; border-radius: 11px; display: grid; place-content: center; background: color-mix(in oklab, var(--accent) 16%, transparent); color: var(--accent); margin-block-end: .9rem; }
-.feature .ic svg { inline-size: 21px; block-size: 21px; }
-.feature h3 { font-size: 1.08rem; }
-.feature p { color: var(--muted); font-size: .96rem; margin-block-start: .4rem; }
-
-/* ---------- Screenshots showcase ---------- */
-.shots { display: grid; gap: clamp(22px, 4vw, 40px); }
-.shot { display: grid; gap: clamp(16px, 3vw, 34px); align-items: center; grid-template-columns: 1fr; }
-@media (min-width: 880px) {
-  .shot { grid-template-columns: 1fr 1.35fr; }
-  .shot.flip .txt { order: 2; }
+/* ---- Balance (comparison) ---- */
+.bal { border: 1px solid var(--rule-strong); border-radius: 8px; overflow: hidden; }
+.brow { display: grid; grid-template-columns: 1.2fr 1fr 1fr; align-items: center; }
+.brow + .brow { border-block-start: 1px solid var(--rule); }
+.brow > div { padding: .85rem clamp(.7rem, 1.8vw, 1.2rem); font-size: .95rem; }
+.brow.bh > div { font-family: var(--mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: var(--muted); }
+html[dir="rtl"] .brow.bh > div { font-family: var(--font-ar); letter-spacing: 0; }
+.brow.bh .bwc { color: var(--violet); }
+.brow .pk { color: var(--ink-soft); font-weight: 600; }
+.brow .bwc { background: color-mix(in oklab, var(--violet) 7%, var(--sheet)); font-weight: 700; }
+.brow .yes { color: var(--ok); display: inline-flex; align-items: center; gap: .35em; font-weight: 700; }
+.brow .yes svg { inline-size: 16px; block-size: 16px; }
+.brow .cl { color: var(--muted); }
+@media (max-width: 620px) {
+  .brow { grid-template-columns: 1fr; gap: 0; }
+  .brow > div { padding-block: .4rem; }
+  .brow.bh { display: none; }
+  .brow .bwc::before { content: "Billwell · "; color: var(--violet); font-weight: 700; }
+  .brow .cl::before { content: "Cloud · "; color: var(--muted); font-weight: 700; }
+  .brow + .brow { border-block-start: 2px solid var(--rule-strong); }
 }
-.shot .txt h3 { font-size: clamp(1.3rem, 1rem + 1vw, 1.7rem); }
-.shot .txt p { color: var(--muted); margin-block-start: .6rem; }
-.shot .txt ul { margin: 1rem 0 0; padding: 0; list-style: none; display: grid; gap: .5rem; }
-.shot .txt li { display: flex; gap: .6rem; align-items: flex-start; color: var(--muted); font-size: .96rem; }
-.shot .txt li svg { color: var(--accent); inline-size: 18px; block-size: 18px; flex: none; margin-block-start: .2rem; }
 
-/* ---------- Why ---------- */
-.why { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
-.why .card { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.4rem; }
-.why .card .big { font-size: 1.8rem; font-weight: 800; color: var(--accent); }
-.why .card h3 { font-size: 1.05rem; margin-block-start: .5rem; }
-.why .card p { color: var(--muted); font-size: .95rem; margin-block-start: .4rem; }
+/* ---- Notes / FAQ ---- */
+.notes { display: grid; gap: .6rem; }
+.notes details { border: 1px solid var(--rule); border-radius: var(--radius); padding: .1rem 1.1rem; background: var(--sheet); }
+.notes summary { cursor: pointer; font-weight: 700; padding-block: 1rem; list-style: none; display: flex; gap: .8rem; align-items: center; }
+.notes summary::-webkit-details-marker { display: none; }
+.notes summary .art { font-family: var(--mono); font-size: .76rem; font-weight: 700; color: var(--violet); flex: none; }
+.notes summary .q { flex: 1; }
+.notes summary .pm { inline-size: 18px; block-size: 18px; flex: none; background: var(--violet); mask: var(--plus) center/contain no-repeat; -webkit-mask: var(--plus) center/contain no-repeat; transition: transform .2s ease; }
+.notes details[open] summary .pm { transform: rotate(45deg); }
+.notes details[open] > p { color: var(--ink-soft); padding-block: 0 1rem; padding-inline-start: 2.1rem; animation: fadeDown .3s ease; }
+html[dir="rtl"] .notes details[open] > p { padding-inline-start: 0; padding-inline-end: 2.1rem; }
 
-/* ---------- FAQ ---------- */
-.faq { display: grid; gap: .7rem; max-inline-size: 820px; }
-.faq details { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: .4rem 1.1rem; }
-.faq summary { cursor: pointer; font-weight: 700; padding-block: .9rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; align-items: center; }
-.faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; color: var(--accent); font-size: 1.4rem; font-weight: 700; line-height: 1; }
-.faq details[open] summary::after { content: "−"; }
-.faq details p { color: var(--muted); padding-block-end: 1rem; }
-
-/* ---------- Notify / CTA ---------- */
-.notify { text-align: center; }
-.notify .box {
-  background: linear-gradient(180deg, var(--panel-2), var(--panel));
-  border: 1px solid var(--border-strong); border-radius: var(--radius-lg);
-  padding: clamp(30px, 5vw, 56px); max-inline-size: 720px; margin-inline: auto;
+/* ---- Signature / stamp CTA ---- */
+.sign { position: relative; z-index: 1; padding: var(--pad); padding-inline-start: clamp(30px, 6vw, 92px); border-block-start: 3px double var(--rule-strong); background: var(--sheet-2); }
+.sign-grid { display: grid; gap: 2rem; grid-template-columns: 1fr; align-items: center; }
+@media (min-width: 820px) { .sign-grid { grid-template-columns: 1.4fr auto; } }
+.toutes-lettres { font-size: .9rem; color: var(--muted); }
+.toutes-lettres b { color: var(--ink); font-weight: 800; }
+.sign h2 { font-size: clamp(1.7rem, 1.2rem + 2vw, 2.6rem); margin-block: .5rem .4rem; }
+.sign .lede { color: var(--ink-soft); max-inline-size: 48ch; }
+.sign .cta-row { margin-block-start: 1.3rem; }
+.btn-xl { font-size: 1.05rem; padding-block: .85em; padding-inline: 1.7em; }
+.sign .small { margin-block-start: 1rem; font-size: .82rem; color: var(--muted); max-inline-size: 52ch; }
+.sign .small a { color: var(--violet); text-decoration: underline; text-underline-offset: 3px; }
+.stamp {
+  justify-self: center; inline-size: 168px; block-size: 168px; border-radius: 50%; display: grid; place-content: center; text-align: center;
+  color: var(--violet); border: 2.5px solid currentColor; box-shadow: inset 0 0 0 5px color-mix(in oklab, var(--violet) 18%, transparent);
+  transform: rotate(-9deg); opacity: .92; padding: 1rem; background: color-mix(in oklab, var(--violet) 5%, transparent);
 }
-.notify h2 { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem); }
-.notify p { color: var(--muted); margin-block-start: .7rem; max-inline-size: 48ch; margin-inline: auto; }
-.notify .btn { margin-block-start: 1.5rem; font-size: 1.05rem; padding-inline: 1.7em; }
-.notify .small { font-size: .85rem; margin-block-start: 1rem; }
+.stamp .big { font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; line-height: 1; letter-spacing: .02em; }
+html[dir="rtl"] .stamp .big { font-family: var(--font-ar); font-weight: 800; }
+.stamp .sm { font-family: var(--mono); font-size: .62rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; margin-block-start: .4rem; }
+html[dir="rtl"] .stamp .sm { font-family: var(--font-ar); letter-spacing: 0; }
+.stamp .st { inline-size: 20px; block-size: 20px; color: var(--amber); margin: .35rem auto 0; }
 
-/* ---------- Footer ---------- */
-footer.site { border-block-start: 1px solid var(--border); padding-block: 2.4rem; color: var(--muted); font-size: .9rem; }
-footer.site .row { display: flex; flex-wrap: wrap; gap: 1rem 1.6rem; align-items: center; }
-footer.site a:hover { color: var(--text); }
-footer.site .spacer { margin-inline-start: auto; }
-.suite { display: inline-flex; align-items: center; gap: .5em; }
+/* ---- Document footer ---- */
+.docfoot { inline-size: min(100% - 2*var(--gutter), var(--maxw)); margin-inline: auto; margin-block-end: 3rem; display: flex; flex-wrap: wrap; gap: .6rem 1.6rem; align-items: center; color: var(--muted); font-size: .85rem; }
+.docfoot .mono { font-size: .78rem; }
+.docfoot a:hover { color: var(--ink); }
+.docfoot .spacer { margin-inline-start: auto; }
 
-:where(a, button, summary):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+/* ============ Motion & utilities ============ */
+html.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s cubic-bezier(.22,.61,.36,1), transform .6s cubic-bezier(.22,.61,.36,1); transition-delay: var(--rd, 0ms); }
+html.js .reveal.in { opacity: 1; transform: none; }
+.progress { position: fixed; inset-block-start: 0; inset-inline: 0; block-size: 3px; z-index: 60; transform: scaleX(0); transform-origin: 0 50%; background: linear-gradient(90deg, var(--violet), var(--amber)); pointer-events: none; }
+html[dir="rtl"] .progress { transform-origin: 100% 50%; }
+.to-top { position: fixed; inset-block-end: 22px; inset-inline-end: 22px; z-index: 55; inline-size: 44px; block-size: 44px; border-radius: 50%; border: 0; cursor: pointer; display: grid; place-content: center; color: #fff; background: linear-gradient(135deg, var(--violet), var(--violet-2)); box-shadow: var(--shadow-sm); opacity: 0; transform: translateY(14px) scale(.9); pointer-events: none; transition: opacity .25s, transform .25s; }
+.to-top.show { opacity: 1; transform: none; pointer-events: auto; }
+.to-top svg { inline-size: 21px; block-size: 21px; }
+.skip { position: fixed; inset-block-start: -80px; inset-inline-start: 12px; z-index: 200; background: var(--violet); color: #fff; font-weight: 700; padding: .6em 1em; border-radius: 9px; transition: inset-block-start .16s ease; }
+.skip:focus { inset-block-start: 12px; }
+main:focus { outline: none; }
+@keyframes fadeDown { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: none; } }
+
+.lightbox { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: clamp(16px, 4vw, 48px); background: color-mix(in oklab, #0b0712 82%, transparent); backdrop-filter: blur(6px); opacity: 0; visibility: hidden; transition: opacity .22s ease, visibility .22s; }
+.lightbox.open { opacity: 1; visibility: visible; }
+.lightbox img { max-inline-size: min(1200px, 100%); max-block-size: 86vh; inline-size: auto; block-size: auto; border-radius: 12px; border: 1px solid var(--rule-strong); box-shadow: 0 40px 100px -30px rgba(0,0,0,.7); transform: scale(.96); transition: transform .26s cubic-bezier(.22,.61,.36,1); }
+.lightbox.open img { transform: none; }
+.lightbox .close { position: absolute; inset-block-start: 20px; inset-inline-end: 20px; inline-size: 44px; block-size: 44px; border-radius: 50%; cursor: pointer; border: 1px solid rgba(255,255,255,.25); background: rgba(20,14,28,.7); color: #fff; display: grid; place-content: center; }
+.lightbox .close svg { inline-size: 20px; block-size: 20px; }
+body.lb-open { overflow: hidden; }
+
+.mobile-dl { position: fixed; inset-inline: 0; inset-block-end: 0; z-index: 54; display: none; align-items: center; gap: .9rem; padding: .6rem var(--gutter); padding-block-end: max(.6rem, env(safe-area-inset-bottom)); background: color-mix(in oklab, var(--sheet) 90%, transparent); backdrop-filter: blur(14px); border-block-start: 1px solid var(--rule-strong); transform: translateY(115%); transition: transform .3s cubic-bezier(.22,.61,.36,1); }
+.mobile-dl.show { transform: none; }
+.mobile-dl .ml { display: flex; flex-direction: column; line-height: 1.25; font-size: .76rem; color: var(--muted); font-weight: 600; }
+.mobile-dl .ml b { color: var(--ink); font-size: .96rem; }
+.mobile-dl .btn { margin-inline-start: auto; }
+@media (max-width: 720px) { .mobile-dl { display: flex; } .to-top { inset-block-end: 82px; } }
+
+:where(a, button, summary, [tabindex]):focus-visible { outline: 2px solid var(--violet); outline-offset: 3px; border-radius: 5px; }
+@media (prefers-reduced-motion: reduce) {
+  html.js .reveal { opacity: 1 !important; transform: none !important; transition: none; }
+  .pshot img, .lightbox, .lightbox img, .mobile-dl, .notes details[open] > p { transition: none; animation: none; }
+}
+:root { --plus: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 5v14M5 12h14' stroke='%23000' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E"); }
 </style>
 </head>
 <body>
 
-<header class="site">
-  <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="Billwell"><span class="mark">B</span> Billwell</a>
-    <nav class="nav-links" aria-label="Navigation principale">
-      <a href="#features" data-ar="المميزات">Fonctionnalités</a>
-      <a href="#mandate" data-ar="الفوترة الإلكترونية">Conformité DGI</a>
-      <a href="#shots" data-ar="لقطات">Captures</a>
-      <a href="#faq" data-ar="أسئلة">FAQ</a>
+<a class="skip" href="#doc" data-ar="تخطّي إلى المحتوى">Aller au contenu</a>
+
+<header class="bar">
+  <div class="in">
+    <a class="brand" href="#doc" aria-label="Billwell">
+      <span class="mark"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 14 60 40 86 50 60 60 50 86 40 60 14 50 40 40Z" fill="currentColor"/></svg></span> Billwell
+    </a>
+    <span class="filechip"><span class="dot"></span> <span class="mono">BW·2026·001 — facture</span></span>
+    <nav aria-label="Sections">
+      <a href="#lignes" data-ar="البنود">Lignes</a>
+      <a href="#conformite" data-ar="المطابقة">Conformité</a>
+      <a href="#annexes" data-ar="المرفقات">Annexes</a>
+      <a href="#notes" data-ar="ملاحظات">Notes</a>
     </nav>
-    <div class="nav-actions">
+    <div class="actions">
       <div class="lang-toggle" role="group" aria-label="Langue / اللغة">
         <button type="button" data-setlang="fr" aria-pressed="true">FR</button>
         <button type="button" data-setlang="ar" aria-pressed="false">ع</button>
       </div>
-      <a class="btn btn-primary" href="#download" data-ar="تحميل">Télécharger</a>
+      <button type="button" class="icon-btn theme-toggle" aria-label="Thème clair / sombre">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A8 8 0 1 1 11.2 3a6 6 0 0 0 9.8 9.8Z"/></svg>
+      </button>
+      <a class="btn btn-primary" href="#signer" data-ar="تحميل">Télécharger</a>
     </div>
   </div>
 </header>
 
-<main id="top">
+<main id="doc" tabindex="-1">
+  <article class="sheet">
+    <div class="watermark" aria-hidden="true" data-ar="فاتورة">FACTURE</div>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="wrap">
-      <span class="eyebrow" data-ar="فوترة ومخزون · المغرب">Facturation &amp; stock · Maroc</span>
-      <h1 data-ar="فوترة مطابقة للمديرية العامة للضرائب، بسيطة وعلى جهازك.">La facturation conforme DGI, simple et sur votre appareil.</h1>
-      <p class="lede" data-ar="فواتير، عروض أسعار، إشعارات دائنة، ضريبة القيمة المضافة بعدّة نسب وإدارة المخزون للمقاولين الذاتيين والمقاولات الصغيرة جدًا بالمغرب. جاهزة للفاتورة الإلكترونية (UBL 2.1)، بدون اشتراك وبدون سحابة إجبارية.">Devis, factures, avoirs, TVA multi-taux et gestion de stock pour auto-entrepreneurs et TPE au Maroc. Prête pour la facture électronique (UBL&nbsp;2.1), sans abonnement et sans cloud obligatoire.</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary" href="https://github.com/zak-ship-it-57/billwell-site/releases/download/v0.1.0/Billwell-Setup-0.1.0.exe" data-ar="تحميل لويندوز">Télécharger pour Windows</a>
-        <a class="btn btn-ghost" href="#features" data-ar="اكتشف المميزات">Voir les fonctionnalités</a>
-      </div>
-      <p style="margin-block-start:.8rem;font-size:.85rem;color:var(--muted)" data-ar="ويندوز 10/11 · مجاني · حوالي 120 ميغا">Windows 10 / 11 · gratuit · ~120 Mo</p>
-      <div class="hero-trust">
-        <span><i class="dot"></i> ICE · IF · Patente</span>
-        <span><i class="dot"></i> <span data-ar="ض.ق.م 20/10/0">TVA 20/10/0</span></span>
-        <span><i class="dot"></i> <span data-ar="هور خط · محلي">Hors-ligne · local</span></span>
-        <span><i class="dot"></i> Français · العربية · English</span>
+    <!-- MASTHEAD -->
+    <section class="block masthead">
+      <div class="mh-top">
+        <div class="party">
+          <div class="k" data-ar="المُصدِر">Émetteur</div>
+          <b>Billwell</b>
+          <span data-ar="من مجموعة Alcove · المغرب">Suite Alcove · Maroc</span>
+        </div>
+        <div class="party">
+          <div class="k" data-ar="المرسَل إليه">Destinataire</div>
+          <b data-ar="مقاولتك">Votre TPE</b>
+          <span data-ar="مقاول ذاتي · مقاولة صغيرة">Auto-entrepreneur · indépendant</span>
+        </div>
+        <div class="mh-meta">
+          <div class="line"><span class="k" data-ar="رقم">Nº</span> <span class="docno mono">BW·2026·001</span></div>
+          <div class="line"><span class="k" data-ar="التاريخ">Date</span> <span class="v">01 · 12 · 2026</span></div>
+          <div class="line"><span class="k" data-ar="الاستحقاق">Échéance</span> <span class="v" data-ar="عند الاستلام">à réception</span></div>
+        </div>
       </div>
 
-      <div class="hero-shot">
-        <figure class="frame" style="margin:0">
-          <div class="bar"><i></i><i></i><i></i></div>
-          <img src="assets/screens/dashboard.png" width="2720" height="1700" fetchpriority="high"
-               alt="Tableau de bord de Billwell : encaissements, factures en retard, déclaration de TVA et alertes de stock bas.">
-        </figure>
+      <div class="objet">
+        <div class="k" data-ar="الموضوع">Objet</div>
+        <h1 data-ar="فوترة مطابقة، أنيقة أخيرًا.">La facturation conforme, <em>enfin</em> élégante.</h1>
+        <p class="lede" data-ar="عروض أسعار، فواتير، إشعارات دائنة، ض.ق.م بعدّة نسب ومخزون — للمقاولين الذاتيين والمقاولات الصغيرة بالمغرب. جاهزة للفاتورة الإلكترونية UBL 2.1، بدون اشتراك.">Devis, factures, avoirs, TVA multi-taux et stock pour les indépendants et TPE au Maroc. Prête pour la facture électronique UBL&nbsp;2.1 — sans abonnement, sur votre appareil.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/zak-ship-it-57/billwell-site/releases/download/v0.1.0/Billwell-Setup-0.1.0.exe" data-ar="تحميل لويندوز">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
+            Télécharger pour Windows
+          </a>
+          <a class="btn btn-ghost" href="#lignes" data-ar="عرض البنود">Voir les lignes</a>
+        </div>
+        <p class="hero-sub">Windows 10 / 11 · <span data-ar="مجاني">gratuit</span> · ~120 Mo</p>
+        <div class="mentions">
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> ICE · IF · Patente</span>
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> <span data-ar="ض.ق.م 20/10/0">TVA 20/10/0</span></span>
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> <span data-ar="دون اتصال">Hors-ligne</span></span>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- MANDATE -->
-  <section class="mandate" id="mandate">
-    <div class="wrap grid">
-      <div>
-        <span class="section-head kicker" data-ar="الفاتورة الإلكترونية قادمة">La facture électronique arrive</span>
-        <h2 style="margin-block:.5rem .2rem" data-ar="المغرب ينتقل إلى الفوترة الإلكترونية">Le Maroc passe à la facturation électronique</h2>
-        <p data-ar="تعمل المديرية العامة للضرائب على تعميم الفاتورة الإلكترونية (نموذج UBL 2.1، مع المصادقة عبر منصة xHub). تتولّد مع Billwell فواتير مهيكلة ومطابقة، مع تصدير للفاتورة الإلكترونية جاهز لذلك.">La DGI déploie la facture électronique au Maroc (format UBL&nbsp;2.1, modèle de clearance via la plateforme xHub). Billwell génère déjà des factures structurées, conformes, et un export e-facture prêt pour cette échéance.</p>
-        <p class="note" data-ar="ملاحظة: يبقى الجدول الزمني والعتبات رهينين بصدور مرسوم التطبيق. نعرض التواريخ المتداولة بحذر ونُحدّثها عند النشر الرسمي.">Transparence : le calendrier et les seuils d'obligation dépendent du décret d'application, non encore publié. Nous présentons les dates évoquées avec prudence et les mettons à jour dès leur publication officielle.</p>
-      </div>
-      <div class="timeline" aria-label="Calendrier indicatif">
-        <div class="tl-item"><span class="yr">2026</span><span class="t" data-ar="الشركات الكبرى الخاضعة للضريبة على الشركات (حسب الإعلانات).">Grandes entreprises assujetties à l'IS (selon les annonces).</span></div>
-        <div class="tl-item"><span class="yr">2027</span><span class="t" data-ar="المقاولات الصغيرة والمتوسطة والمقاولون الذاتيون فوق 500.000 درهم (رهن المرسوم).">PME, TPE et auto-entrepreneurs au-delà de 500&nbsp;000&nbsp;DH (sous réserve du décret).</span></div>
-        <div class="tl-item"><span class="yr">+</span><span class="t" data-ar="أصغر المقاولين الذاتيين لاحقًا — تبقى العتبات غير مؤكدة.">Les plus petits auto-entrepreneurs ensuite — seuils encore non confirmés.</span></div>
-      </div>
-    </div>
-  </section>
+    <!-- FIGURE -->
+    <section class="fig">
+      <figure class="figframe" style="margin:0">
+        <div class="fbar"><i></i><i></i><i></i><span class="url">billwell — tableau de bord</span></div>
+        <picture>
+          <source type="image/webp" srcset="assets/screens/dashboard.webp">
+          <img src="assets/screens/dashboard.png" width="1800" height="1125" fetchpriority="high"
+               alt="Tableau de bord de Billwell : encaissements, factures en retard, déclaration de TVA et alertes de stock.">
+        </picture>
+      </figure>
+      <figcaption class="figcap mono"><b data-ar="شكل 1">Fig. 1</b> — <span data-ar="لوحة القيادة: الأولويات، ض.ق.م والمخزون.">tableau de bord : priorités, TVA et stock.</span></figcaption>
+    </section>
 
-  <!-- FEATURES -->
-  <section id="features">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker" data-ar="كل ما تحتاجه">Tout ce qu'il vous faut</span>
-        <h2 data-ar="من عرض السعر إلى الفاتورة الإلكترونية — والمخزون">Du devis à l'e-facture — et le stock avec.</h2>
-        <p data-ar="أداة واحدة لإصدار وثائق مطابقة، ومتابعة ضريبة القيمة المضافة والنفقات، وإدارة مخزونك.">Un seul outil pour émettre des documents conformes, suivre la TVA et les dépenses, et gérer votre stock.</p>
+    <!-- LINE ITEMS -->
+    <section class="block" id="lignes">
+      <div class="seclabel">
+        <span class="no mono">§ 1</span>
+        <h2 data-ar="بنود الفاتورة">Désignation des prestations</h2>
+        <span class="fill" aria-hidden="true"></span>
       </div>
-      <div class="features">
-        <div class="feature">
-          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></div>
-          <h3 data-ar="فواتير وعروض أسعار مطابقة">Factures &amp; devis conformes</h3>
-          <p data-ar="المعلومات الإلزامية (ICE، IF، الباتنتا، ترقيم متسلسل)، وتحويل عرض السعر إلى فاتورة بنقرة.">Mentions obligatoires (ICE, IF, patente, série continue) et conversion devis → facture en un clic.</p>
-        </div>
-        <div class="feature">
-          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h10"/></svg></div>
-          <h3 data-ar="ض.ق.م بعدّة نسب">TVA multi-taux</h3>
-          <p data-ar="20٪ / 10٪ / 0٪ (معفى)، توزيع حسب النسبة وتقدير تصريح ض.ق.م.">20 % / 10 % / 0 % (exonéré), ventilation par taux et estimation de la déclaration de TVA.</p>
-        </div>
-        <div class="feature">
-          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10h18M7 15h4"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg></div>
-          <h3 data-ar="إشعارات دائنة (Avoirs)">Avoirs (notes de crédit)</h3>
-          <p data-ar="ترقيم مستقل (AV)، مع إعادة الكميات إلى المخزون بشكل اختياري.">Numérotation séparée (AV) et restitution des quantités en stock en option.</p>
-        </div>
-        <div class="feature">
-          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8l-9-5-9 5v8l9 5 9-5zM3.3 7.3 12 12l8.7-4.7M12 12v9"/></svg></div>
-          <h3 data-ar="إدارة المخزون">Gestion de stock</h3>
-          <p data-ar="المخزون مُشتق من سجل حركات (وليس عدّادًا ثابتًا)، تنبيهات المخزون المنخفض، التقييم والهامش.">Stock dérivé d'un registre de mouvements (jamais un compteur figé) : alertes de stock bas, valorisation et marge.</p>
-        </div>
-        <div class="feature">
-          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
-          <h3 data-ar="النفقات والنتيجة">Dépenses &amp; résultat</h3>
-          <p data-ar="النفقات، الأعباء المتكررة، حساب النتيجة الشهري ومتابعة الخزينة.">Dépenses, charges récurrentes, compte de résultat mensuel et suivi de trésorerie.</p>
-        </div>
-        <div class="feature">
-          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v12H4z"/><path d="M8 20h8M12 16v4"/><path d="M8 9l2 2 4-4"/></svg></div>
-          <h3 data-ar="فاتورة إلكترونية (UBL 2.1)">Facture électronique (UBL 2.1)</h3>
-          <p data-ar="تصدير مطابق للفاتورة الإلكترونية، جاهز للتصريح عبر DGI/xHub.">Export conforme au format retenu par la réforme, prêt pour la télédéclaration DGI/xHub.</p>
-        </div>
-        <div class="feature">
-          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5M4 19h16M8 15v-4M12 15V8M16 15v-6"/></svg></div>
-          <h3 data-ar="تقارير وكشوفات">Rapports &amp; relevés</h3>
-          <p data-ar="رقم المعاملات، ض.ق.م، الديون المستحقة، كشوفات الزبناء، وتصدير CSV/PDF.">Chiffre d'affaires, TVA, créances, relevés clients et exports CSV / PDF.</p>
-        </div>
-        <div class="feature">
-          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 20h10M12 18v2"/><path d="M8 11l2 2 4-4"/></svg></div>
-          <h3 data-ar="على جهازك">Sur votre appareil</h3>
-          <p data-ar="بيانات محلية، اشتغال دون اتصال، نسخة احتياطية بيدك — بدون سحابة إجبارية.">Données locales, fonctionnement hors-ligne, sauvegarde que vous maîtrisez — sans cloud obligatoire.</p>
-        </div>
-        <div class="feature">
-          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div>
-          <h3 data-ar="ثلاثي اللغة">Trilingue</h3>
-          <p data-ar="الفرنسية، العربية (من اليمين إلى اليسار) والإنجليزية — مصمَّم للسياق المغربي (الدارجة).">Français, العربية (droite à gauche) et anglais — pensé pour le contexte marocain (darija).</p>
-        </div>
-        <div class="feature">
-          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></div>
-          <h3 data-ar="بدون اشتراك">Sans abonnement</h3>
-          <p data-ar="تطبيق سطح مكتب — بدون رسوم شهرية ولا رسوم لكل فاتورة.">Application de bureau — pas de frais mensuels ni de coût par facture.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+      <div class="ledger-wrap">
+        <div class="ltable">
+          <div class="lhead">
+            <span class="h" data-ar="رقم">Nº</span>
+            <span class="h" data-ar="البيان">Désignation</span>
+            <span class="h" data-ar="المرجع">Réf.</span>
+            <span class="h end" data-ar="الحالة">Statut</span>
+          </div>
 
-  <!-- SCREENSHOTS -->
-  <section id="shots" style="background:var(--bg-2);border-block:1px solid var(--border)">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker" data-ar="جولة سريعة">En images</span>
-        <h2 data-ar="واجهة واضحة، وثائق احترافية">Une interface claire, des documents professionnels.</h2>
-      </div>
-      <div class="shots">
+          <div class="lrow">
+            <span class="ln">01</span>
+            <div class="ds"><b data-ar="فواتير وعروض أسعار مطابقة">Factures &amp; devis conformes</b><p data-ar="المعلومات الإلزامية (ICE، IF، الباتنتا، ترقيم متسلسل)، تحويل عرض السعر إلى فاتورة بنقرة، المبلغ بالحروف والاقتطاع من المصدر.">Mentions obligatoires (ICE, IF, patente, série continue), devis → facture en un clic, montant en toutes lettres et retenue à la source.</p></div>
+            <span class="ref">FA-01</span>
+            <span class="st"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> <span data-ar="مضمَّن">Inclus</span></span>
+          </div>
 
-        <div class="shot">
-          <div class="txt">
-            <h3 data-ar="فاتورة مطابقة، جاهزة للطبع أو PDF">Une facture conforme, prête à imprimer ou en PDF</h3>
-            <p data-ar="رأسية بمعلوماتك الإلزامية، المبلغ بالحروف، ض.ق.م حسب النسبة، والاقتطاع من المصدر عند الاقتضاء.">En-tête avec vos mentions obligatoires, montant en toutes lettres, TVA par taux et retenue à la source le cas échéant.</p>
+          <div class="lrow">
+            <span class="ln">02</span>
+            <div class="ds"><b data-ar="ض.ق.م بعدّة نسب">TVA multi-taux</b><p data-ar="20٪ / 10٪ / 0٪، توزيع حسب النسبة وتقدير التصريح.">20 / 10 / 0 %, ventilation par taux et estimation de la déclaration.</p></div>
+            <span class="ref">TVA</span>
+            <span class="st"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> <span data-ar="مضمَّن">Inclus</span></span>
+          </div>
+
+          <div class="lrow">
+            <span class="ln">03</span>
+            <div class="ds"><b data-ar="إشعارات دائنة">Avoirs</b><p data-ar="ترقيم مستقل مع إعادة الكميات إلى المخزون اختياريًا.">Numérotation séparée et restitution de stock en option.</p></div>
+            <span class="ref">AV-03</span>
+            <span class="st"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> <span data-ar="مضمَّن">Inclus</span></span>
+          </div>
+
+          <div class="lrow">
+            <span class="ln">04</span>
+            <div class="ds"><b data-ar="مخزون مُشتق من السجل">Stock dérivé du registre</b><p data-ar="كل كمية مباعة أو مشتراة أو معادة تُحدّث المخزون تلقائيًا — مع تنبيهات المخزون المنخفض، التقييم والهامش.">Chaque quantité vendue, achetée ou retournée met le stock à jour — alertes de stock bas, valorisation et marge comprises.</p></div>
+            <span class="ref">STK</span>
+            <span class="st"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> <span data-ar="مضمَّن">Inclus</span></span>
+          </div>
+
+          <div class="lrow">
+            <span class="ln">05</span>
+            <div class="ds"><b data-ar="النفقات والنتيجة">Dépenses &amp; résultat</b><p data-ar="الأعباء المتكررة وحساب النتيجة الشهري.">Charges récurrentes et compte de résultat mensuel.</p></div>
+            <span class="ref">DEP</span>
+            <span class="st"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> <span data-ar="مضمَّن">Inclus</span></span>
+          </div>
+
+          <div class="lrow">
+            <span class="ln">06</span>
+            <div class="ds"><b data-ar="تقارير وكشوفات">Rapports &amp; relevés</b><p data-ar="رقم المعاملات، الديون، كشوفات الزبناء وتصدير CSV/PDF.">CA, créances, relevés clients et exports CSV / PDF.</p></div>
+            <span class="ref">RAP</span>
+            <span class="st"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> <span data-ar="مضمَّن">Inclus</span></span>
+          </div>
+
+          <div class="lrow">
+            <span class="ln">07</span>
+            <div class="ds"><b data-ar="على جهازك">Sur votre appareil</b><p data-ar="بيانات محلية، اشتغال دون اتصال، نسخة احتياطية بيدك.">Données locales, hors-ligne, sauvegarde que vous maîtrisez.</p></div>
+            <span class="ref">LOC</span>
+            <span class="st"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> <span data-ar="مضمَّن">Inclus</span></span>
+          </div>
+
+          <div class="lrow">
+            <span class="ln">08</span>
+            <div class="ds"><b data-ar="فاتورة إلكترونية UBL 2.1">Facture électronique UBL 2.1</b><p data-ar="تصدير مطابق، جاهز للتصريح عبر DGI/xHub.">Export conforme, prêt pour la télédéclaration DGI / xHub.</p></div>
+            <span class="ref">UBL</span>
+            <span class="st"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> <span data-ar="مضمَّن">Inclus</span></span>
+          </div>
+        </div>
+
+        <aside class="totals" aria-label="Récapitulatif">
+          <div class="tt" data-ar="الملخّص">Récapitulatif</div>
+          <div class="trow"><span class="lab" data-ar="الاشتراك">Abonnement</span><span class="dots" aria-hidden="true"></span><span class="amt">0 DH</span></div>
+          <div class="trow"><span class="lab" data-ar="بياناتك (محليًا)">Vos données (local)</span><span class="dots" aria-hidden="true"></span><span class="amt big-up">100 %</span></div>
+          <div class="trow"><span class="lab" data-ar="اللغات">Langues</span><span class="dots" aria-hidden="true"></span><span class="amt big-up">3</span></div>
+          <div class="trow"><span class="lab" data-ar="صيغة الفاتورة الإلكترونية">Format e-facture</span><span class="dots" aria-hidden="true"></span><span class="amt">UBL 2.1</span></div>
+          <div class="tfinal">
+            <span class="lab" data-ar="المجموع">Total à payer</span>
+            <span class="big">0 DH</span>
+          </div>
+          <div class="tnote mono" data-ar="إلى الأبد · بدون رسوم خفية">à vie · sans frais cachés</div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ANNEXES -->
+    <section class="block" id="annexes">
+      <div class="seclabel">
+        <span class="no mono">§ 2</span>
+        <h2 data-ar="المرفقات">Pièces jointes</h2>
+        <span class="fill" aria-hidden="true"></span>
+      </div>
+      <div class="annex">
+        <div class="piece">
+          <div class="pcopy">
+            <span class="ptag" data-ar="المرفق أ · الفواتير">Pièce A · Factures</span>
+            <h3 data-ar="فاتورة مطابقة، جاهزة للطبع أو PDF">Conforme, prête à imprimer ou en PDF</h3>
+            <p data-ar="رأسية بمعلوماتك الإلزامية، المبلغ بالحروف، ض.ق.م حسب النسبة والاقتطاع عند الاقتضاء.">En-tête avec vos mentions obligatoires, montant en toutes lettres, TVA par taux et retenue à la source le cas échéant.</p>
             <ul>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="ICE · IF · RC · الباتنتا على الوثيقة">ICE · IF · RC · patente sur le document</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تتبّع الأداءات والرصيد">Suivi des paiements et du solde</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تصدير الفاتورة الإلكترونية UBL">Export e-facture UBL en un clic</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تصدير الفاتورة الإلكترونية UBL بنقرة">Export e-facture UBL en un clic</span></li>
             </ul>
           </div>
-          <figure class="frame" style="margin:0">
-            <div class="bar"><i></i><i></i><i></i></div>
-            <img src="assets/screens/invoice.png" width="2720" height="1700" loading="lazy"
-                 alt="Une facture payée dans Billwell, avec ICE, IF, patente, deux taux de TVA et montant en toutes lettres.">
+          <figure class="pshot" style="margin:0"><span class="clip" aria-hidden="true"></span>
+            <div class="fbar"><i></i><i></i><i></i></div>
+            <picture><source type="image/webp" srcset="assets/screens/invoice.webp"><img src="assets/screens/invoice.png" width="1800" height="1125" loading="lazy" alt="Une facture payée dans Billwell avec ICE, IF, patente, deux taux de TVA et montant en toutes lettres."></picture>
           </figure>
         </div>
 
-        <div class="shot flip">
-          <div class="txt">
-            <h3 data-ar="مخزون دائمًا متوافق مع وثائقك">Un stock toujours cohérent avec vos documents</h3>
-            <p data-ar="كل كمية مباعة أو مشتراة أو معادة تُحدّث المخزون تلقائيًا. المخزون الحالي مُشتق من السجل، لا عدّاد يُخطئ.">Chaque quantité vendue, achetée ou retournée met le stock à jour. L'en-stock est dérivé du registre, pas un compteur qui dérive.</p>
+        <div class="piece flip">
+          <div class="pcopy">
+            <span class="ptag" data-ar="المرفق ب · المخزون">Pièce B · Stock</span>
+            <h3 data-ar="مخزون دائمًا متوافق مع وثائقك">Toujours cohérent avec vos documents</h3>
+            <p data-ar="المخزون الحالي مُشتق من سجل الحركات، لا عدّاد يُخطئ.">L'en-stock est dérivé du registre de mouvements, pas un compteur qui dérive.</p>
             <ul>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تنبيهات المخزون المنخفض وعتبة إعادة الطلب">Alertes de stock bas &amp; seuil de réapprovisionnement</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تنبيهات المخزون المنخفض وعتبة إعادة الطلب">Alertes de stock bas &amp; seuil de réappro</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تقييم المخزون والهامش">Valorisation du stock et marge</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تصدير CSV للمحاسب">Export CSV pour le comptable</span></li>
             </ul>
           </div>
-          <figure class="frame" style="margin:0">
-            <div class="bar"><i></i><i></i><i></i></div>
-            <img src="assets/screens/stock.png" width="2720" height="1700" loading="lazy"
-                 alt="Écran Stock de Billwell : articles suivis, en-stock, coût d'achat, valeur et statut.">
+          <figure class="pshot" style="margin:0"><span class="clip" aria-hidden="true"></span>
+            <div class="fbar"><i></i><i></i><i></i></div>
+            <picture><source type="image/webp" srcset="assets/screens/stock.webp"><img src="assets/screens/stock.png" width="1800" height="1125" loading="lazy" alt="Écran Stock de Billwell : articles suivis, en-stock, coût d'achat, valeur et statut."></picture>
           </figure>
         </div>
 
-        <div class="shot">
-          <div class="txt">
+        <div class="piece">
+          <div class="pcopy">
+            <span class="ptag" data-ar="المرفق ج · التقارير">Pièce C · Rapports</span>
             <h3 data-ar="رؤية واضحة لنشاطك">Une vision claire de votre activité</h3>
-            <p data-ar="رقم المعاملات شهرًا بشهر، ض.ق.م، الديون المستحقة والنتيجة — بدون جدول Excel.">Chiffre d'affaires mois par mois, TVA, créances et résultat — sans tableur à maintenir.</p>
+            <p data-ar="رقم المعاملات شهرًا بشهر، ض.ق.م، الديون والنتيجة — بدون جدول Excel.">Chiffre d'affaires mois par mois, TVA, créances et résultat — sans tableur à maintenir.</p>
             <ul>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="لوحة قيادة بالمهام ذات الأولوية">Tableau de bord avec les tâches prioritaires</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تقدير تصريح ض.ق.م">Estimation de la déclaration de TVA</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="كشوفات الزبناء وتتبّع الديون">Relevés clients et suivi des impayés</span></li>
             </ul>
           </div>
-          <figure class="frame" style="margin:0">
-            <div class="bar"><i></i><i></i><i></i></div>
-            <img src="assets/screens/reports.png" width="2720" height="1700" loading="lazy"
-                 alt="Rapport de chiffre d'affaires sur douze mois dans Billwell, avec total HT, TVA et TTC.">
+          <figure class="pshot" style="margin:0"><span class="clip" aria-hidden="true"></span>
+            <div class="fbar"><i></i><i></i><i></i></div>
+            <picture><source type="image/webp" srcset="assets/screens/reports.webp"><img src="assets/screens/reports.png" width="1800" height="1125" loading="lazy" alt="Rapport de chiffre d'affaires sur douze mois dans Billwell, avec total HT, TVA et TTC."></picture>
           </figure>
         </div>
+      </div>
+    </section>
 
+    <!-- JOURNAL (mandate) -->
+    <section class="block" id="conformite">
+      <div class="seclabel">
+        <span class="no mono">§ 3</span>
+        <h2 data-ar="دفتر المطابقة — الفاتورة الإلكترونية">Journal de conformité — facture-e</h2>
+        <span class="fill" aria-hidden="true"></span>
       </div>
-    </div>
-  </section>
+      <p class="lead" data-ar="تعمل المديرية العامة للضرائب على تعميم الفاتورة الإلكترونية (UBL 2.1، مصادقة عبر xHub). يُسجّل Billwell قيدًا واحدًا واضحًا: جاهز اليوم.">La DGI déploie la facture électronique (format UBL&nbsp;2.1, clearance via la plateforme xHub). Billwell inscrit déjà une écriture simple : prêt dès aujourd'hui.</p>
+      <div class="jhead" style="margin-block-start:1.4rem">
+        <span class="h" data-ar="التاريخ">Date</span>
+        <span class="h" data-ar="القيد">Écriture</span>
+        <span class="h" data-ar="الحالة">Statut</span>
+      </div>
+      <div class="jrow done">
+        <span class="date" data-ar="اليوم">Aujourd'hui</span>
+        <span class="ec" data-ar="Billwell — تصدير UBL 2.1 مطابق، جاهز.">Billwell — export UBL 2.1 conforme, disponible.</span>
+        <span class="stat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> <span data-ar="جاهز">Prêt</span></span>
+      </div>
+      <div class="jrow">
+        <span class="date">2026</span>
+        <span class="ec" data-ar="الشركات الكبرى الخاضعة للضريبة على الشركات (حسب الإعلانات).">Grandes entreprises assujetties à l'IS (selon les annonces).</span>
+        <span class="stat" data-ar="مرتقب">À venir</span>
+      </div>
+      <div class="jrow">
+        <span class="date">2027</span>
+        <span class="ec" data-ar="المقاولات الصغيرة والمقاولون الذاتيون فوق 500.000 درهم (رهن المرسوم).">PME, TPE et auto-entrepreneurs au-delà de 500&nbsp;000&nbsp;DH (sous réserve du décret).</span>
+        <span class="stat" data-ar="مرتقب">À venir</span>
+      </div>
+      <div class="jrow">
+        <span class="date mono">+</span>
+        <span class="ec" data-ar="أصغر المقاولين الذاتيين لاحقًا — العتبات غير مؤكدة بعد.">Les plus petits auto-entrepreneurs ensuite — seuils non confirmés.</span>
+        <span class="stat" data-ar="مرتقب">À venir</span>
+      </div>
+      <p class="annot" data-ar="شفافية: يبقى الجدول الزمني والعتبات رهينين بمرسوم التطبيق غير المنشور بعد. نعرض التواريخ المتداولة بحذر ونحدّثها عند النشر الرسمي.">Transparence : le calendrier et les seuils dépendent du décret d'application, non encore publié. Nous présentons les dates évoquées avec prudence et les mettons à jour dès leur publication.</p>
+      <a class="jlink" href="facturation-electronique-maroc.html" data-ar="دليل مفصّل: الفاتورة الإلكترونية بالمغرب ←">Guide détaillé : la facture électronique au Maroc →</a>
+    </section>
 
-  <!-- WHY -->
-  <section id="why">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker" data-ar="لماذا Billwell">Pourquoi Billwell</span>
-        <h2 data-ar="مصمَّم للمغرب، لا مكيَّف على عجل">Conçu pour le Maroc, pas adapté à la hâte.</h2>
+    <!-- BALANCE (comparison) -->
+    <section class="block">
+      <div class="seclabel">
+        <span class="no mono">§ 4</span>
+        <h2 data-ar="موازنة: محلي مقابل سحابي">Balance : local vs cloud</h2>
+        <span class="fill" aria-hidden="true"></span>
       </div>
-      <div class="why">
-        <div class="card">
-          <div class="big">0 DH/mois</div>
-          <h3 data-ar="بدون اشتراك لكل فاتورة">Sans abonnement par facture</h3>
-          <p data-ar="على عكس الحلول السحابية التي تفرض رسومًا شهرية أو سقفًا للفواتير، يشتغل Billwell على جهازك.">Contrairement aux solutions cloud à l'abonnement ou au plafond de factures, Billwell tourne sur votre appareil.</p>
-        </div>
-        <div class="card">
-          <div class="big">100 %</div>
-          <h3 data-ar="بياناتك عندك">Vos données chez vous</h3>
-          <p data-ar="تُخزَّن محليًا وتشتغل دون اتصال. أنت من يقرّر النسخ الاحتياطي، لا منصة بعيدة.">Stockées localement, utilisables hors-ligne. C'est vous qui décidez de la sauvegarde, pas une plateforme distante.</p>
-        </div>
-        <div class="card">
-          <div class="big">DGI</div>
-          <h3 data-ar="جاهز للفاتورة الإلكترونية">Prêt pour l'e-facture</h3>
-          <p data-ar="المعلومات الإلزامية وتصدير UBL 2.1 مبنيان منذ البداية — لا إضافة تُلحق لاحقًا.">Mentions obligatoires et export UBL 2.1 intégrés dès le départ — pas un module ajouté après coup.</p>
-        </div>
-        <div class="card">
-          <div class="big">ع / Fr</div>
-          <h3 data-ar="بلغتك">Dans votre langue</h3>
-          <p data-ar="فرنسية، عربية (من اليمين إلى اليسار) وإنجليزية، مع مفردات ملائمة للسياق المغربي.">Français, arabe (de droite à gauche) et anglais, avec un vocabulaire adapté au contexte marocain.</p>
-        </div>
+      <div class="bal">
+        <div class="brow bh"><div class="pk" data-ar="البند">Poste</div><div class="bwc">Billwell</div><div data-ar="سحابة · SaaS">Cloud · SaaS</div></div>
+        <div class="brow"><div class="pk" data-ar="الثمن">Prix</div><div class="bwc"><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg></span> <span data-ar="مجاني، بدون رسوم شهرية">Gratuit</span></div><div class="cl" data-ar="اشتراك شهري أو سنوي عادةً">Abonnement (souvent)</div></div>
+        <div class="brow"><div class="pk" data-ar="بياناتك">Vos données</div><div class="bwc"><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg></span> <span data-ar="على جهازك">Sur votre appareil</span></div><div class="cl" data-ar="على خوادم بعيدة">Serveurs distants</div></div>
+        <div class="brow"><div class="pk" data-ar="دون اتصال">Hors-ligne</div><div class="bwc"><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg></span> <span data-ar="كامل">Complet</span></div><div class="cl" data-ar="يتطلّب اتصالًا عادةً">Connexion requise</div></div>
+        <div class="brow"><div class="pk" data-ar="سقف الفواتير">Plafond de factures</div><div class="bwc"><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg></span> <span data-ar="بلا حدود">Aucun</span></div><div class="cl" data-ar="حسب الصيغة">Selon l'offre</div></div>
+        <div class="brow"><div class="pk" data-ar="فاتورة إلكترونية UBL">Facture-e UBL 2.1</div><div class="bwc"><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg></span> <span data-ar="مدمجة">Incluse</span></div><div class="cl" data-ar="حسب الصيغة">Selon l'offre</div></div>
+        <div class="brow"><div class="pk" data-ar="اللغات">Langues</div><div class="bwc"><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg></span> FR · ع · EN</div><div class="cl" data-ar="متغيّر">Variable</div></div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FAQ -->
-  <section id="faq" style="background:var(--bg-2);border-block:1px solid var(--border)">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">FAQ</span>
-        <h2 data-ar="أسئلة متكرّرة">Questions fréquentes</h2>
+    <!-- NOTES / FAQ -->
+    <section class="block" id="notes">
+      <div class="seclabel">
+        <span class="no mono">§ 5</span>
+        <h2 data-ar="ملاحظات وشروط">Notes &amp; conditions</h2>
+        <span class="fill" aria-hidden="true"></span>
       </div>
-      <div class="faq">
+      <div class="notes">
         <details open>
-          <summary data-ar="هل Billwell مطابق للفوترة الإلكترونية للمديرية العامة للضرائب؟">Billwell est-il conforme à la facturation électronique de la DGI ?</summary>
-          <p data-ar="يُنتج Billwell فواتير مهيكلة بالمعلومات الإلزامية (ICE، IF، الباتنتا، ترقيم متسلسل) ويصدّر الفاتورة الإلكترونية بصيغة UBL 2.1 المعتمدة في الإصلاح المغربي. يبقى الجدول الزمني والعتبات رهينين بمرسوم التطبيق غير المنشور بعد؛ نتابع التنظيم ونُحدّث التطبيق.">Billwell génère des factures structurées avec les mentions obligatoires (ICE, IF, patente, numérotation en série continue) et exporte la facture électronique au format UBL 2.1, retenu par la réforme marocaine. Le calendrier et les seuils d'obligation dépendent du décret d'application, non encore publié ; nous suivons la réglementation et mettons l'application à jour.</p>
+          <summary><span class="art mono">Art. 1</span> <span class="q" data-ar="هل Billwell مطابق للفوترة الإلكترونية للمديرية العامة للضرائب؟">Billwell est-il conforme à la facturation électronique de la DGI ?</span><span class="pm" aria-hidden="true"></span></summary>
+          <p data-ar="يُنتج Billwell فواتير مهيكلة بالمعلومات الإلزامية ويصدّر الفاتورة الإلكترونية بصيغة UBL 2.1 المعتمدة. يبقى الجدول الزمني رهينًا بمرسوم التطبيق؛ نتابع التنظيم ونُحدّث التطبيق.">Billwell génère des factures structurées avec les mentions obligatoires (ICE, IF, patente, série continue) et exporte l'e-facture au format UBL 2.1, retenu par la réforme. Le calendrier dépend du décret d'application, non encore publié ; nous suivons la réglementation et mettons l'application à jour.</p>
         </details>
         <details>
-          <summary data-ar="هل تُرسَل بياناتي إلى السحابة؟">Mes données sont-elles envoyées dans le cloud ?</summary>
-          <p data-ar="لا. يخزّن Billwell بياناتك محليًا على جهازك ويشتغل دون اتصال. تحتفظ بالتحكّم، مع نسخة احتياطية تُطلقها بنفسك. لا سحابة إجبارية.">Non. Billwell stocke vos données localement sur votre appareil et fonctionne hors-ligne. Vous gardez le contrôle, avec une sauvegarde que vous déclenchez vous-même. Aucun cloud n'est obligatoire.</p>
+          <summary><span class="art mono">Art. 2</span> <span class="q" data-ar="هل تُرسَل بياناتي إلى السحابة؟">Mes données sont-elles envoyées dans le cloud ?</span><span class="pm" aria-hidden="true"></span></summary>
+          <p data-ar="لا. يخزّن Billwell بياناتك محليًا ويشتغل دون اتصال. تحتفظ بالتحكّم مع نسخة احتياطية تُطلقها بنفسك.">Non. Billwell stocke vos données localement et fonctionne hors-ligne. Vous gardez le contrôle, avec une sauvegarde que vous déclenchez vous-même. Aucun cloud n'est obligatoire.</p>
         </details>
         <details>
-          <summary data-ar="هل يدير Billwell ض.ق.م والإشعارات الدائنة؟">Billwell gère-t-il la TVA et les avoirs ?</summary>
-          <p data-ar="نعم: ض.ق.م بنسب 20٪ و10٪ و0٪ (معفى)، توزيع حسب النسبة، وتقدير لتصريح ض.ق.م. تُرقَّم الإشعارات الدائنة بشكل مستقل ويمكنها اختياريًا إعادة الكميات إلى المخزون.">Oui : TVA à 20 %, 10 % et 0 % (exonéré), ventilation par taux et estimation de la déclaration de TVA. Les avoirs sont numérotés séparément et peuvent, en option, remettre les quantités en stock.</p>
-        </details>
-        <details>
-          <summary data-ar="هل يناسب المقاولين الذاتيين؟">Convient-il aux auto-entrepreneurs ?</summary>
-          <p data-ar="نعم. صُمِّم Billwell أولًا للمقاولين الذاتيين والمقاولات الصغيرة جدًا: واجهة بسيطة، معلومات مطابقة، تتبّع سقوف نظام المقاول الذاتي والاقتطاع من المصدر عند الاقتضاء.">Oui. Billwell est pensé d'abord pour les auto-entrepreneurs et les TPE : interface simple, mentions conformes, suivi des plafonds du régime auto-entrepreneur et de la retenue à la source applicable.</p>
-        </details>
-        <details>
-          <summary data-ar="هل هو متوفّر وهل هو مجاني؟">Est-il disponible, et est-il gratuit ?</summary>
+          <summary><span class="art mono">Art. 3</span> <span class="q" data-ar="هل هو متوفّر وهل هو مجاني؟">Est-il disponible, et est-il gratuit ?</span><span class="pm" aria-hidden="true"></span></summary>
           <p data-ar="نعم. Billwell متوفّر الآن لنظام ويندوز مجانًا — حمّله من هذه الصفحة. نسخة أندرويد قيد الإعداد.">Oui. Billwell est disponible dès maintenant pour Windows, gratuitement — téléchargez-le depuis cette page. La version Android est en préparation.</p>
         </details>
         <details>
-          <summary data-ar="هل هو متوفر بالعربية؟">Billwell est-il disponible en arabe ?</summary>
-          <p data-ar="نعم، Billwell ثلاثي اللغة: الفرنسية والعربية (بمظهر من اليمين إلى اليسار) والإنجليزية، مصمَّم للسياق المغربي.">Oui, Billwell est trilingue : français, العربية (avec une mise en page de droite à gauche) et anglais, pensé pour le contexte marocain.</p>
+          <summary><span class="art mono">Art. 4</span> <span class="q" data-ar="هل يناسب المقاولين الذاتيين؟">Convient-il aux auto-entrepreneurs ?</span><span class="pm" aria-hidden="true"></span></summary>
+          <p data-ar="نعم. صُمِّم أولًا للمقاولين الذاتيين والمقاولات الصغيرة: واجهة بسيطة، معلومات مطابقة، تتبّع السقوف والاقتطاع من المصدر.">Oui. Billwell est pensé d'abord pour les auto-entrepreneurs et les TPE : interface simple, mentions conformes, suivi des plafonds et de la retenue à la source applicable.</p>
+        </details>
+        <details>
+          <summary><span class="art mono">Art. 5</span> <span class="q" data-ar="هل Billwell متوفّر بالعربية؟">Billwell est-il disponible en arabe ?</span><span class="pm" aria-hidden="true"></span></summary>
+          <p data-ar="نعم، Billwell ثلاثي اللغات: الفرنسية، العربية (بمحاذاة من اليمين إلى اليسار) والإنجليزية، مصمَّم للسياق المغربي.">Oui, Billwell est trilingue : français, العربية (avec mise en page de droite à gauche) et anglais, pensé pour le contexte marocain.</p>
         </details>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- DOWNLOAD -->
-  <section class="notify" id="download">
-    <div class="wrap">
-      <div class="box">
-        <h2 data-ar="حمّل Billwell">Téléchargez Billwell</h2>
-        <p data-ar="Billwell متوفّر الآن لنظام ويندوز. ثبّته على جهازك — تبقى بياناتك عندك. نسخة أندرويد قريبًا.">Billwell est disponible pour Windows. Installez-le sur votre appareil — vos données restent chez vous. Version Android bientôt.</p>
-        <a class="btn btn-primary" href="https://github.com/zak-ship-it-57/billwell-site/releases/download/v0.1.0/Billwell-Setup-0.1.0.exe" data-ar="تحميل لويندوز">Télécharger pour Windows</a>
-        <p class="small" data-ar="ويندوز 10/11 · مجاني · التطبيق غير موقّع بعد: عند ظهور تنبيه Windows SmartScreen، اضغط «معلومات إضافية» ثم «تشغيل على أي حال».">Windows 10 / 11 · gratuit. L'application n'est pas encore signée : si Windows SmartScreen s'affiche, cliquez sur « Informations complémentaires » puis « Exécuter quand même ».</p>
-        <p class="small" style="margin-block-start:1rem" data-ar="سؤال؟ راسلنا على atlaslittleapps@outlook.com">Une question ? Écrivez-nous à <a href="mailto:atlaslittleapps@outlook.com" style="color:var(--accent)">atlaslittleapps@outlook.com</a>.</p>
+    <!-- SIGNATURE / STAMP CTA -->
+    <section class="sign" id="signer">
+      <div class="sign-grid">
+        <div>
+          <p class="toutes-lettres" data-ar="أُوقفت هذه الفاتورة على مبلغ: &lrm;<b>صفر درهم</b>&lrm;.">Arrêté la présente facture à la somme de : <b>zéro dirham</b>.</p>
+          <h2 data-ar="وقّع، ونزّل.">Signez, et téléchargez.</h2>
+          <p class="lede" data-ar="متوفّر الآن لنظام ويندوز. ثبّته على جهازك — تبقى بياناتك عندك. نسخة أندرويد قريبًا.">Disponible pour Windows. Installez-le sur votre appareil — vos données restent chez vous. Version Android bientôt.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-xl" href="https://github.com/zak-ship-it-57/billwell-site/releases/download/v0.1.0/Billwell-Setup-0.1.0.exe" data-ar="تحميل لويندوز">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
+              Télécharger pour Windows
+            </a>
+          </div>
+          <p class="small" data-ar="ويندوز 10/11 · التطبيق غير موقّع بعد: عند ظهور Windows SmartScreen، اضغط «معلومات إضافية» ثم «تشغيل على أي حال». سؤال؟ atlaslittleapps@outlook.com">Windows 10 / 11 · l'application n'est pas encore signée : si Windows SmartScreen s'affiche, cliquez sur « Informations complémentaires » puis « Exécuter quand même ». Une question ? <a href="mailto:atlaslittleapps@outlook.com">atlaslittleapps@outlook.com</a></p>
+        </div>
+        <div class="stamp" aria-hidden="true">
+          <div class="big">Billwell</div>
+          <div class="sm" data-ar="مطابق · DGI">Conforme · DGI</div>
+          <svg class="st" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 14.5 9.5 22 12 14.5 14.5 12 22 9.5 14.5 2 12 9.5 9.5Z"/></svg>
+          <div class="sm">UBL 2.1</div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </article>
 
-</main>
-
-<footer class="site">
-  <div class="wrap row">
-    <a class="brand" href="#top" style="font-size:1rem"><span class="mark" style="inline-size:24px;block-size:24px;font-size:.85rem">B</span> Billwell</a>
-    <span class="suite" data-ar="جزء من مجموعة Alcove">Fait partie de la suite Alcove</span>
+  <div class="docfoot">
+    <a class="brand" href="#doc" style="font-size:1rem"><span class="mark" style="inline-size:24px;block-size:24px"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 14 60 40 86 50 60 60 50 86 40 60 14 50 40 40Z" fill="currentColor"/></svg></span> Billwell</a>
+    <span data-ar="جزء من مجموعة Alcove">Fait partie de la suite Alcove</span>
+    <a href="facturation-electronique-maroc.html" data-ar="الفاتورة الإلكترونية">Facture électronique</a>
+    <a href="logiciel-facture-auto-entrepreneur-maroc.html" data-ar="برنامج الفواتير">Logiciel de facture</a>
     <span class="spacer"></span>
-    <a href="#features" data-ar="المميزات">Fonctionnalités</a>
-    <a href="#faq">FAQ</a>
+    <span class="mono">Page 1 / 1 · BW·2026·001</span>
     <span>© 2026 Billwell</span>
   </div>
-</footer>
+</main>
 
 <script>
 (function () {
   var root = document.documentElement;
-  // Preserve each element's original French text so we can restore it.
-  var nodes = document.querySelectorAll('[data-ar]');
-  nodes.forEach(function (el) { el.setAttribute('data-fr', el.textContent); });
 
-  function apply(lang) {
+  /* zellige SVG pattern as CSS var (two overlapping squares = 8-point star lattice) */
+  function zellige(stroke) {
+    var svg = "<svg xmlns='http://www.w3.org/2000/svg' width='46' height='46' viewBox='0 0 46 46'><g fill='none' stroke='" + stroke + "' stroke-width='1'><rect x='11' y='11' width='24' height='24'/><rect x='11' y='11' width='24' height='24' transform='rotate(45 23 23)'/></g></svg>";
+    return "url(\"data:image/svg+xml," + encodeURIComponent(svg) + "\")";
+  }
+  root.style.setProperty('--zellige', zellige('rgba(90,63,240,.10)'));
+
+  /* ---------- Theme ---------- */
+  function setTheme(t) { if (t === 'light' || t === 'dark') { root.setAttribute('data-theme', t); try { localStorage.setItem('billwell.ledger.theme', t); } catch (e) {} } }
+  try { var st = localStorage.getItem('billwell.ledger.theme'); if (st) setTheme(st); } catch (e) {}
+  document.querySelector('.theme-toggle').addEventListener('click', function () {
+    var dark = matchMedia('(prefers-color-scheme: dark)').matches;
+    var cur = root.getAttribute('data-theme') || (dark ? 'dark' : 'light');
+    setTheme(cur === 'dark' ? 'light' : 'dark');
+  });
+
+  /* ---------- Language ---------- */
+  var nodes = document.querySelectorAll('[data-ar]');
+  nodes.forEach(function (el) { el.setAttribute('data-fr', el.innerHTML); });
+  function applyLang(lang) {
     var ar = lang === 'ar';
     root.setAttribute('lang', ar ? 'ar' : 'fr');
     root.setAttribute('dir', ar ? 'rtl' : 'ltr');
     root.setAttribute('data-lang', lang);
-    nodes.forEach(function (el) {
-      var v = el.getAttribute(ar ? 'data-ar' : 'data-fr');
-      if (v != null) el.textContent = v;
+    nodes.forEach(function (el) { var v = el.getAttribute(ar ? 'data-ar' : 'data-fr'); if (v != null) el.innerHTML = v; });
+    document.querySelectorAll('[data-setlang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-setlang') === lang)); });
+    try { localStorage.setItem('billwell.ledger.lang', lang); } catch (e) {}
+    refreshDynamic();
+  }
+  document.querySelectorAll('[data-setlang]').forEach(function (b) { b.addEventListener('click', function () { applyLang(b.getAttribute('data-setlang')); }); });
+
+  /* ---------- Motion & interactivity ---------- */
+  root.classList.add('js');
+  var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function i18n(fr, ar) { return root.getAttribute('data-lang') === 'ar' ? ar : fr; }
+  var dyn = [];
+  function refreshDynamic() { dyn.forEach(function (fn) { fn(); }); }
+
+  function countUp(el) {
+    if (reduced) return;
+    var txt = el.textContent, m = txt.match(/\d[\d\s.,]*/);
+    if (!m) return;
+    var target = parseFloat(m[0].replace(/[\s,]/g, ''));
+    if (!isFinite(target) || target === 0) return;
+    var pre = txt.slice(0, m.index), post = txt.slice(m.index + m[0].length);
+    var start = performance.now(), dur = 900;
+    requestAnimationFrame(function step(now) {
+      var t = Math.min(1, (now - start) / dur);
+      el.textContent = pre + Math.round(target * (1 - Math.pow(1 - t, 3))) + post;
+      if (t < 1) requestAnimationFrame(step); else el.textContent = txt;
     });
-    document.querySelectorAll('[data-setlang]').forEach(function (b) {
-      b.setAttribute('aria-pressed', String(b.getAttribute('data-setlang') === lang));
-    });
-    try { localStorage.setItem('billwell.site.lang', lang); } catch (e) {}
   }
 
-  document.querySelectorAll('[data-setlang]').forEach(function (b) {
-    b.addEventListener('click', function () { apply(b.getAttribute('data-setlang')); });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('in');
+        e.target.querySelectorAll && e.target.querySelectorAll('.big-up').forEach(function (n) { countUp(n); });
+        io.unobserve(e.target);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    var mark = function (sel, stagger) {
+      document.querySelectorAll(sel).forEach(function (el, i) {
+        el.classList.add('reveal');
+        if (stagger) el.style.setProperty('--rd', Math.min(i, 8) * 55 + 'ms');
+        io.observe(el);
+      });
+    };
+    mark('.masthead .mh-top', false); mark('.objet', false); mark('.fig', false);
+    mark('.lrow', true); mark('.totals', false);
+    mark('.piece', false); mark('.jrow', true); mark('.bal', false);
+    mark('.notes details', true); mark('.sign-grid', false);
+  }
+
+  // Lightbox
+  var lb = document.createElement('div');
+  lb.className = 'lightbox'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true');
+  var lbClose = document.createElement('button');
+  lbClose.className = 'close'; lbClose.type = 'button';
+  lbClose.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+  var lbImg = document.createElement('img'); lbImg.alt = '';
+  lb.appendChild(lbClose); lb.appendChild(lbImg); document.body.appendChild(lb);
+  dyn.push(function () { lbClose.setAttribute('aria-label', i18n('Fermer', 'إغلاق')); });
+  var lastFocus = null;
+  function openLB(src, alt) { lbImg.src = src; lbImg.alt = alt || ''; lastFocus = document.activeElement; lb.classList.add('open'); document.body.classList.add('lb-open'); requestAnimationFrame(function () { lbClose.focus(); }); }
+  function closeLB() { lb.classList.remove('open'); document.body.classList.remove('lb-open'); if (lastFocus && lastFocus.focus) lastFocus.focus(); }
+  lbClose.addEventListener('click', closeLB);
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLB(); });
+  document.addEventListener('keydown', function (e) { if (!lb.classList.contains('open')) return; if (e.key === 'Escape') closeLB(); else if (e.key === 'Tab') { e.preventDefault(); lbClose.focus(); } });
+  document.querySelectorAll('.figframe, .pshot').forEach(function (frame) {
+    var img = frame.querySelector('img'); if (!img) return;
+    img.setAttribute('role', 'button'); img.setAttribute('tabindex', '0');
+    function open() { openLB(img.currentSrc || img.src, img.alt); }
+    frame.addEventListener('click', open);
+    img.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
   });
 
-  var saved;
-  try { saved = localStorage.getItem('billwell.site.lang'); } catch (e) {}
-  if (saved === 'ar') apply('ar');
+  // Mobile download bar
+  var EXE = 'https://github.com/zak-ship-it-57/billwell-site/releases/download/v0.1.0/Billwell-Setup-0.1.0.exe';
+  var mdl = document.createElement('div'); mdl.className = 'mobile-dl';
+  var mLabel = document.createElement('span'); mLabel.className = 'ml'; mLabel.innerHTML = '<b>Billwell</b>';
+  var mTag = document.createElement('span'); mLabel.appendChild(mTag);
+  var mBtn = document.createElement('a'); mBtn.className = 'btn btn-primary'; mBtn.href = EXE;
+  mdl.appendChild(mLabel); mdl.appendChild(mBtn); document.body.appendChild(mdl);
+  dyn.push(function () { mTag.textContent = i18n('Gratuit · Windows 10/11', 'مجاني · ويندوز 10/11'); mBtn.textContent = i18n('Télécharger', 'تحميل'); });
+
+  // Progress + scrollspy + back-to-top + header + mobile bar
+  var progress = document.createElement('div'); progress.className = 'progress'; document.body.appendChild(progress);
+  var toTop = document.createElement('button'); toTop.className = 'to-top'; toTop.type = 'button';
+  toTop.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>';
+  toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' }); });
+  document.body.appendChild(toTop);
+  dyn.push(function () { toTop.setAttribute('aria-label', i18n('Haut de page', 'إلى الأعلى')); });
+
+  var header = document.querySelector('header.bar');
+  var signEl = document.querySelector('#signer');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.bar nav a'));
+  var secs = navLinks.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  var ticking = false;
+  function onScroll() {
+    var h = document.documentElement, st = h.scrollTop || document.body.scrollTop;
+    var max = h.scrollHeight - h.clientHeight;
+    progress.style.transform = 'scaleX(' + (max > 0 ? st / max : 0) + ')';
+    toTop.classList.toggle('show', st > 640);
+    header.classList.toggle('scrolled', st > 8);
+    var pos = st + 130, cur = null;
+    secs.forEach(function (s) { if (s && s.offsetTop <= pos) cur = s.id; });
+    navLinks.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + cur); });
+    if (signEl) {
+      var past = st > 520;
+      var dr = signEl.getBoundingClientRect();
+      var inView = dr.top < h.clientHeight * 0.92 && dr.bottom > 0;
+      mdl.classList.toggle('show', past && !inView);
+    }
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, { passive: true });
+
+  // init
+  refreshDynamic();
+  var savedLang; try { savedLang = localStorage.getItem('billwell.ledger.lang'); } catch (e) {}
+  if (savedLang === 'ar') applyLang('ar');
+  onScroll();
 })();
 </script>
 </body>
