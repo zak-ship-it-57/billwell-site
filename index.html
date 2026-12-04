@@ -509,7 +509,7 @@ body.lb-open { overflow: hidden; }
           </a>
           <a class="btn btn-ghost" href="#lignes" data-ar="عرض البنود">Voir les lignes</a>
         </div>
-        <p class="hero-sub">Windows 10 / 11 · <span data-ar="مجاني">gratuit</span> · ~120 Mo</p>
+        <p class="hero-sub">Windows 10 / 11 · <span data-ar="مجاني">gratuit</span> · ~120 Mo · <span data-ar="بياناتك تبقى على حاسوبك">vos données restent sur votre PC</span></p>
         <div class="mentions">
           <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> ICE · IF · Patente</span>
           <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> <span data-ar="ض.ق.م 20/10/0">TVA 20/10/0</span></span>
@@ -910,12 +910,35 @@ body.lb-open { overflow: hidden; }
 
   // Mobile download bar
   var EXE = 'https://github.com/zak-ship-it-57/billwell-site/releases/download/v0.1.0/Billwell-Setup-0.1.0.exe';
+  // Billwell installs on Windows. A visitor on a phone or Mac can't run the .exe here, so
+  // rather than a dead download, let them send the link to their PC — native share sheet,
+  // with a WhatsApp fallback. On Windows the links download as normal.
+  var isWindows = /Windows NT/i.test(navigator.userAgent);
+  function sendToPC(e) {
+    if (isWindows) return; // let the real download proceed on Windows
+    e.preventDefault();
+    var msg = i18n('Billwell — logiciel de facturation gratuit, à installer sur PC Windows :',
+                   'Billwell — برنامج فوترة مجاني، يُثبَّت على حاسوب ويندوز:');
+    if (navigator.share) { navigator.share({ title: 'Billwell', text: msg, url: EXE }).catch(function () {}); return; }
+    window.open('https://wa.me/?text=' + encodeURIComponent(msg + ' ' + EXE), '_blank', 'noopener');
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('a[href$=".exe"]'), function (a) { a.addEventListener('click', sendToPC); });
+
   var mdl = document.createElement('div'); mdl.className = 'mobile-dl';
   var mLabel = document.createElement('span'); mLabel.className = 'ml'; mLabel.innerHTML = '<b>Billwell</b>';
   var mTag = document.createElement('span'); mLabel.appendChild(mTag);
   var mBtn = document.createElement('a'); mBtn.className = 'btn btn-primary'; mBtn.href = EXE;
+  mBtn.addEventListener('click', sendToPC);
   mdl.appendChild(mLabel); mdl.appendChild(mBtn); document.body.appendChild(mdl);
-  dyn.push(function () { mTag.textContent = i18n('Gratuit · Windows 10/11', 'مجاني · ويندوز 10/11'); mBtn.textContent = i18n('Télécharger', 'تحميل'); });
+  dyn.push(function () {
+    if (isWindows) {
+      mTag.textContent = i18n('Gratuit · Windows 10/11', 'مجاني · ويندوز 10/11');
+      mBtn.textContent = i18n('Télécharger', 'تحميل');
+    } else {
+      mTag.textContent = i18n('Gratuit · à installer sur PC', 'مجاني · يُثبَّت على الحاسوب');
+      mBtn.textContent = i18n('Envoyer sur mon PC', 'أرسِله إلى حاسوبي');
+    }
+  });
 
   // Progress + scrollspy + back-to-top + header + mobile bar
   var progress = document.createElement('div'); progress.className = 'progress'; document.body.appendChild(progress);
